@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import {
+  MEDIA_BASELINE_REVISION,
   MEDIA_SLOTS,
   type MediaSlotOverride,
   type ResolvedMediaMap,
@@ -63,7 +64,17 @@ export function readSlotOverrides(): Record<string, MediaSlotOverride> {
     if (!fs.existsSync(p)) return {};
     const raw = fs.readFileSync(p, "utf-8");
     const parsed = JSON.parse(raw);
-    return parsed && typeof parsed === "object" ? parsed : {};
+    if (!parsed || typeof parsed !== "object") return {};
+
+    // Migrate old revision overrides once when curated studio baseline bumps
+    if (parsed._revision !== MEDIA_BASELINE_REVISION) {
+      writeSlotOverrides({});
+      return {};
+    }
+
+    const clean = { ...parsed };
+    delete clean._revision;
+    return clean;
   } catch {
     return {};
   }
@@ -75,7 +86,8 @@ export function writeSlotOverrides(
   const p = getSlotsJsonPath();
   fs.mkdirSync(path.dirname(p), { recursive: true });
   const tmp = `${p}.tmp`;
-  fs.writeFileSync(tmp, JSON.stringify(overrides, null, 2), "utf-8");
+  const payload = { _revision: MEDIA_BASELINE_REVISION, ...overrides };
+  fs.writeFileSync(tmp, JSON.stringify(payload, null, 2), "utf-8");
   fs.renameSync(tmp, p);
 }
 

@@ -186,10 +186,11 @@ export function Hero({
               <HoverVideoMedia
                 posterSrc={
                   heroSlot.poster ||
-                  "/media/posters/jhonanthan-kitesurf-carving-spray.webp"
+                  "/media/posters/jhonanthan-kite-bar-blue-sky.webp"
                 }
                 videoSrc={
-                  heroSlot.video || "/media/clips/prea-kite-crew-good-energy.mp4"
+                  heroSlot.video ||
+                  "/media/clips/sunset-beach-flying-kites-hero.mp4"
                 }
                 ratio="aspect-[4/5]"
                 priority
@@ -277,7 +278,8 @@ export function Identity({
       {/* Subtle full-section hover crossfade of real Preá palm fronds swaying in the wind */}
       <HoverVideoVeil
         videoSrc={
-          idSlot.video || "/media/clips/palm-leaves-swaying-trade-wind.mp4"
+          idSlot.video ||
+          "/media/clips/palm-moon-crimson-sunset-identity.mp4"
         }
         active={logoHover}
         veilClassName="from-deep/90 via-deep/82 to-deepDark/94"
@@ -338,10 +340,16 @@ export function Identity({
 
 const pillarIcons = [Code2, Waves, Landmark, Music2];
 const pillarVideos = [
-  "/media/clips/drone-live-coastal-telemetry.mp4",
-  "/media/clips/turquoise-lagoon-kitesurf-session.mp4",
-  "/media/clips/emerald-sea-white-dunes-coast.mp4",
-  "/media/clips/dj-booth-electronic-vibe-under-palms.mp4",
+  "/media/clips/automation-workflow-architecture.mp4",
+  "/media/clips/aerial-drone-kites-lagoon-coast.mp4",
+  "/media/clips/aerial-coastal-land-lots-prea.mp4",
+  "/media/clips/electronic-party-red-light-vibe.mp4",
+];
+const pillarPosters = [
+  "/media/posters/fullstack-ai-code-architecture.webp",
+  "/media/posters/lagoon-kites-white-dunes-aerial.webp",
+  "/media/posters/aerial-coastal-land-lots-prea.webp",
+  "/media/posters/jhonanthan-night-electronic-vibe.webp",
 ];
 
 const pillarSlotIds = ["pillar-01", "pillar-02", "pillar-03", "pillar-04"];
@@ -383,23 +391,12 @@ export function Pillars({
                 >
                   <SpotlightTiltCard
                     active={on}
-                    className={`h-full cursor-pointer rounded-2xl border p-8 transition-colors duration-500 ${
+                    className={`h-full cursor-pointer rounded-2xl border p-7 transition-colors duration-500 ${
                       on
                         ? "border-deep bg-deep text-white shadow-xl shadow-deep/15"
                         : "border-deep/10 bg-white text-deep hover:border-palm/70"
                     }`}
                   >
-                    {/* Curated video per pillar type with 700ms crossfade & Deep Blue veil */}
-                    <HoverVideoVeil
-                      videoSrc={
-                        slots[pillarSlotIds[i]]?.video ??
-                        pillarVideos[i] ??
-                        pillarVideos[0]
-                      }
-                      active={on}
-                      veilClassName="from-deep/88 via-deep/70 to-deepDark/90"
-                    />
-
                     <div className="relative z-10">
                       <div className="flex items-center justify-between">
                         <span
@@ -423,7 +420,28 @@ export function Pillars({
                         </span>
                       </div>
 
-                      <div className="mt-7 flex items-center gap-3.5">
+                      <div className="mt-5">
+                        <HoverVideoMedia
+                          posterSrc={
+                            slots[pillarSlotIds[i]]?.poster ??
+                            pillarPosters[i] ??
+                            pillarPosters[0]
+                          }
+                          videoSrc={
+                            slots[pillarSlotIds[i]]?.video ??
+                            pillarVideos[i] ??
+                            pillarVideos[0]
+                          }
+                          ratio="aspect-[16/9]"
+                          width={1280}
+                          height={720}
+                          alt={item.title}
+                          forceActive={on}
+                          badge={item.tag}
+                        />
+                      </div>
+
+                      <div className="mt-6 flex items-center gap-3.5">
                         <span
                           className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-xl transition-all duration-300 group-hover:-translate-y-0.5 group-hover:scale-105 ${
                             on
@@ -481,13 +499,13 @@ export function Pillars({
 const storyIcons = [Code2, Compass, Music2, GraduationCap];
 const storyMedia = [
   {
-    video: "/media/clips/beachfront-lounge-ocean-breeze.mp4",
-    poster: "/media/posters/beachfront-lounge-ocean-breeze.webp",
+    video: "/media/clips/drone-live-coastal-telemetry.mp4",
+    poster: "/media/posters/jhonanthan-founder-bw-editorial.webp",
     badge: "01 • PALMWAVE",
   },
   {
-    video: "/media/clips/beach-kitesurf-coaching-safety.mp4",
-    poster: "/media/posters/beach-kitesurf-coaching-safety.webp",
+    video: "/media/clips/jhonanthan-dslr-wave-kitesurfing.mp4",
+    poster: "/media/posters/jhonanthan-kite-shoreline-prep.webp",
     badge: "02 • KITE COACHING",
   },
   {
@@ -775,11 +793,11 @@ const galleryItems = [
   },
   {
     id: "gallery-04",
-    video: "/media/clips/night-fire-art-cultural-celebration.mp4",
-    poster: "/media/posters/night-fire-art-cultural-celebration.webp",
+    video: "/media/clips/night-lounge-dj-hospitality-vibe.mp4",
+    poster: "/media/posters/night-lounge-dj-hospitality-vibe.webp",
     r: "aspect-[4/5]",
     w: 720,
-    h: 960,
+    h: 900,
     off: "md:mt-8",
     badge: "CULTURE • VIBE",
   },

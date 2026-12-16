@@ -24,7 +24,8 @@ export function Reveal({
   className?: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const [shown, setShown] = useState(false);
+  // Start visible on SSR so images and text never render invisible before hydration
+  const [shown, setShown] = useState(true);
 
   useEffect(() => {
     const el = ref.current;
@@ -35,17 +36,22 @@ export function Reveal({
       return;
     }
 
-    const io = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setShown(true);
-          io.disconnect();
-        }
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-    );
-    io.observe(el);
-    return () => io.disconnect();
+    const rect = el.getBoundingClientRect();
+    // Only animate elements currently below the initial viewport fold
+    if (rect.top > window.innerHeight * 0.92) {
+      setShown(false);
+      const io = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            setShown(true);
+            io.disconnect();
+          }
+        },
+        { threshold: 0.06, rootMargin: "0px 0px 40px 0px" }
+      );
+      io.observe(el);
+      return () => io.disconnect();
+    }
   }, []);
 
   const hiddenTransform =

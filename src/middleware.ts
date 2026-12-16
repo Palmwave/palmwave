@@ -25,7 +25,11 @@ function prefersMarkdown(acceptHeader: string): boolean {
 }
 
 export function middleware(request: NextRequest) {
-  const { pathname } = request.nextUrl;
+  const { pathname, hostname, protocol } = request.nextUrl;
+  const isHttps =
+    protocol === "https:" ||
+    request.headers.get("x-forwarded-proto") === "https";
+  const isLocal = hostname === "localhost" || hostname === "127.0.0.1";
 
   if (NEGOTIABLE_PATHS.has(pathname)) {
     const accept = request.headers.get("accept") || "";
@@ -39,6 +43,12 @@ export function middleware(request: NextRequest) {
     const response = NextResponse.next();
     response.headers.set("Link", LINK_HEADER);
     response.headers.append("Vary", "Accept");
+    if (isHttps && !isLocal) {
+      response.headers.set(
+        "Strict-Transport-Security",
+        "max-age=63072000; includeSubDomains; preload"
+      );
+    }
     return response;
   }
 

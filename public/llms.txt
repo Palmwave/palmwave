@@ -1,8 +1,8 @@
 # Palmwave • Jhonanthan Phillips
 
-> Connecting People, Business & Experiences · Full-stack web development, n8n workflow automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara (Ceará, Brazil) for global clients and travelers.
+> Connecting People, Business & Experiences · Full-stack web development, n8n workflow automation, AI solutions, kitesurfing instruction, and trusted local guidance across Preá, Barrinha, Jericoacoara & Tatajuba (Ceará, Brazil) for global clients and travelers.
 
-Palmwave (`https://palmwave.com.br`) is a creative digital studio, full-stack web & AI consultancy, and coastal ecosystem hub founded by **Jhonanthan Phillips** in **Preá (Cruz, Ceará, Brazil)**, adjacent to **Jericoacoara National Park**.
+Palmwave (`https://palmwave.com.br`) is a creative digital studio, full-stack web & AI consultancy, and coastal ecosystem hub founded by **Jhonanthan Phillips** in **Preá (Cruz, Ceará, Brazil)**, operating across **Preá, Barrinha, Jericoacoara, and Tatajuba** and remotely worldwide.
 
 ## Key Pages
 
@@ -15,8 +15,8 @@ Palmwave (`https://palmwave.com.br`) is a creative digital studio, full-stack we
 ## Core Pillars & Services
 
 - [Full-Stack Tech, AI & Digital Strategy](https://palmwave.com.br/#pillars): Custom websites and web apps (Next.js, React, TypeScript, Node.js, Python), `n8n` workflow automation, AI integrations, and brand positioning.
-- [Kitesurfing & Global Kite Trips](https://palmwave.com.br/#pillars): Safety-first kitesurfing coaching, wind and tide reading, guided downwinders in Preá & Jericoacoara, and trip curation.
-- [Preá Hub, Land & Local Guidance](https://palmwave.com.br/#pillars): Bilingual Portuguese/English bridge for travelers, founders, and investors: vetted 4x4 transfers, accommodations, and local real estate/business guidance.
+- [Kitesurfing & Global Kite Trips](https://palmwave.com.br/#pillars): Safety-first kitesurfing coaching, wind and tide reading, guided downwinders across Preá, Barrinha, Jericoacoara & Tatajuba, and trip curation.
+- [Preá, Barrinha, Jericoacoara & Tatajuba Land & Local Guidance](https://palmwave.com.br/#pillars): Bilingual Portuguese/English bridge for travelers, founders, and investors: vetted 4x4 transfers, accommodations, and local real estate/business guidance.
 - [Electronic Music & Hospitality](https://palmwave.com.br/#pillars): Electronic music curation, DJ sets, and coastal hospitality operations.
 
 ## Official Profiles & Machine-Readable Resources

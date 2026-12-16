@@ -32,12 +32,14 @@ export const metadata: Metadata = {
     template: "%s | Palmwave • Jhonanthan Phillips",
   },
   description:
-    "Jhonanthan Phillips & Palmwave: Full-stack web development, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara (Ceará, Brazil) for global clients and travelers.",
+    "Jhonanthan Phillips & Palmwave: Full-stack web development, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance across Preá, Barrinha, Jericoacoara & Tatajuba (Ceará, Brazil) for global clients and travelers.",
   keywords: [
     "Palmwave",
     "Jhonanthan Phillips",
     "Preá",
+    "Barrinha",
     "Jericoacoara",
+    "Tatajuba",
     "Full-Stack Web Developer Brazil",
     "n8n Automation",
     "AI Solutions",

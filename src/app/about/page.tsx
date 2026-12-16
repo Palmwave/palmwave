@@ -46,12 +46,12 @@ export default function AboutPage() {
           <li>
             <strong>Kitesurfing & Coastal Trips:</strong> Safety-first
             kitesurfing instruction, wind and tide reading, and guided
-            downwinders in Preá and Jericoacoara.
+            downwinders across Preá, Barrinha, Jericoacoara, and Tatajuba.
           </li>
           <li>
-            <strong>Preá Hub & Local Guidance:</strong> Vetted 4x4 transfers,
-            trusted accommodations, land opportunities, and bilingual
-            Portuguese/English support for visitors and investors.
+            <strong>Preá, Barrinha, Jeri & Tatajuba Local Guidance:</strong>{" "}
+            Vetted 4x4 transfers, trusted accommodations, land opportunities,
+            and bilingual Portuguese/English support for visitors and investors.
           </li>
           <li>
             <strong>Electronic Music & Hospitality:</strong> Music curation, DJ

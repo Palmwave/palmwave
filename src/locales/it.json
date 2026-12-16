@@ -35,13 +35,13 @@
         "num": "02",
         "title": "Kitesurf e Kite Trips Globali",
         "tag": "In Acqua",
-        "desc": "Lezioni di kitesurf incentrate sulla sicurezza in acqua, lettura del vento e kite trips internazionali."
+        "desc": "Lezioni di kitesurf incentrate sulla sicurezza in acqua, lettura del vento e downwind guidati tra Preá, Barrinha, Jericoacoara e Tatajuba, oltre a kite trips internazionali."
       },
       {
         "num": "03",
-        "title": "Preá Hub, Terreni e Sicurezza Locale",
+        "title": "Preá, Barrinha, Jeri e Tatajuba · Terreni e Supporto Locale",
         "tag": "Fiducia Locale",
-        "desc": "Un ponte culturale nella mecca del kitesurf: opportunità immobiliari, ospitalità e supporto sicuro per chi visita o investe in Brasile."
+        "desc": "Ponte culturale lungo la costa del Ceará: opportunità immobiliari, ospitalità, logistica 4x4 e guida locale sicura tra Preá, Barrinha, Jericoacoara e Tatajuba."
       },
       {
         "num": "04",
@@ -49,6 +49,13 @@
         "tag": "The Vibe",
         "desc": "Curatela musicale, DJing ed eventi che uniscono le persone attraverso la giusta atmosfera."
       }
+    ],
+    "whatsappCta": "Parliamone su WhatsApp",
+    "whatsappMessages": [
+      "Ciao Jhonanthan! Vengo dal sito Palmwave e vorrei parlare di Sito Web, Automazione (n8n) o AI per il mio business.",
+      "Ciao Jhonanthan! Vengo dal sito e vorrei parlare di lezioni di kitesurf, downwind o viaggio tra Preá, Barrinha, Jericoacoara e Tatajuba.",
+      "Ciao Jhonanthan! Vengo dal sito e vorrei parlare di terreni, investimenti o supporto locale a Preá, Barrinha, Jericoacoara e Tatajuba.",
+      "Ciao Jhonanthan! Vengo dal sito e vorrei parlare di musica elettronica, DJ set, eventi o ospitalità."
     ]
   },
   "story": {
@@ -64,11 +71,11 @@
       {
         "role": "Istruttore di Kitesurf e Operations",
         "org": "Kite Caiçara Experience & Global Trips",
-        "detail": "Insegnamento orientato alla sicurezza, accoglienza internazionale e organizzazione trips."
+        "detail": "Insegnamento orientato alla sicurezza, accoglienza internazionale e organizzazione downwind tra Preá, Barrinha, Jericoacoara e Tatajuba."
       },
       {
         "role": "Ospitalità, Eventi e Musica",
-        "org": "Preá e Jericoacoara",
+        "org": "Preá · Barrinha · Jericoacoara · Tatajuba",
         "detail": "Gestione servizi, bar operations ed eventi di musica elettronica."
       },
       {
@@ -96,7 +103,7 @@
     "topics": [
       "Sito Web, Tech e Automazione (Palmwave)",
       "Lezioni di Kitesurf e Kite Trips",
-      "Terreni a Preá e Supporto Locale",
+      "Terreni e Supporto Locale (Preá, Barrinha, Jeri e Tatajuba)",
       "Collaborare / Unirsi al Team",
       "Musica, Eventi e Altre Idee"
     ],
@@ -180,22 +187,22 @@
           "Principiante - Imparare da zero in sicurezza",
           "Intermedio - Progressione e lettura del vento",
           "Avanzato - Downwind e Kite Trips",
-          "Senza kite - Esperienza autentica tra Preá e Jericoacoara"
+          "Senza kite · Esperienza autentica tra Preá, Barrinha, Jericoacoara e Tatajuba"
         ],
-        "select2Label": "Quale supporto cerchi a Preá e nella regione di Jericoacoara?",
+        "select2Label": "Quale supporto cerchi tra Preá, Barrinha, Jericoacoara e Tatajuba?",
         "select2": [
           "Lezioni di Kitesurf e Sicurezza in Acqua",
           "Lezioni + Transfer 4x4 e Alloggio Fidato",
-          "Itinerario Completo e Guida Locale Preá / Jericoacoara",
+          "Itinerario Completo e Guida Locale (Preá · Barrinha · Jeri · Tatajuba)",
           "Downwind di gruppo / Kite Trip internazionale"
         ],
         "inputPlaceholder": "Date / mese previsto e n° persone (es. Ott • 2 persone)",
-        "notesPlaceholder": "Raccontami del tuo viaggio a Preá / Jericoacoara..."
+        "notesPlaceholder": "Raccontami del tuo viaggio tra Preá, Barrinha, Jericoacoara o Tatajuba..."
       },
       {
         "select1Label": "Come posso supportarti sul posto?",
         "select1": [
-          "Terreni e Opportunità Immobiliari (Preá / Jeri)",
+          "Terreni e Opportunità Immobiliari (Preá · Barrinha · Jeri · Tatajuba)",
           "Avviare o Strutturare un'Attività Locale",
           "Soggiorno lungo / Trasferimento con Supporto Sicuro",
           "Concierge dedicato nella regione di Jericoacoara"
@@ -207,7 +214,7 @@
           "Pronto a procedere"
         ],
         "inputPlaceholder": "Periodo previsto o date di visita",
-        "notesPlaceholder": "Descrivi cosa cerchi a Preá o nella regione di Jericoacoara..."
+        "notesPlaceholder": "Descrivi cosa cerchi a Preá, Barrinha, Jericoacoara o Tatajuba..."
       },
       {
         "select1Label": "La tua specializzazione",
@@ -247,7 +254,7 @@
   },
   "faq": {
     "eyebrow": "DOMANDE FREQUENTI",
-    "title": "Domande Comuni su Palmwave e Preá / Jericoacoara",
+    "title": "Domande Comuni su Palmwave e Preá, Barrinha, Jericoacoara e Tatajuba",
     "updatedLabel": "Aggiornato",
     "items": [
       {
@@ -256,11 +263,11 @@
       },
       {
         "q": "Come funzionano le lezioni di kitesurf, i downwind e il supporto viaggio a Preá e Jericoacoara?",
-        "a": "Jhonanthan offre lezioni di kitesurf orientate alla sicurezza in acqua, lettura del vento, downwind guidati e supporto logistico verificato tra Preá e Jericoacoara (transfer 4x4, alloggi fidati ed esperienze locali)."
+        "a": "Jhonanthan offre lezioni di kitesurf orientate alla sicurezza in acqua, lettura del vento, downwind guidati e supporto logistico verificato tra Preá, Barrinha, Jericoacoara e Tatajuba (transfer 4x4 e alloggi fidati)."
       },
       {
         "q": "Visitatori e investitori stranieri possono ricevere supporto locale sicuro per terreni e business a Preá?",
-        "a": "Sì. Radicato sul territorio e fluente in inglese e portoghese, Jhonanthan affianca in modo trasparente chi cerca opportunità immobiliari, partnership locali o soggiorni prolungati in Brasile."
+        "a": "Sì. Radicato tra Preá, Barrinha, Jericoacoara e Tatajuba e fluente in inglese e portoghese, Jhonanthan affianca in modo trasparente chi cerca opportunità immobiliari, partnership locali o soggiorni in Brasile."
       },
       {
         "q": "Quali regioni e lingue copre Palmwave?",

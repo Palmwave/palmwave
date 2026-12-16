@@ -87,7 +87,9 @@ const jsonLd = {
       },
       areaServed: [
         { "@type": "Place", name: "Preá, Cruz, Ceará, Brazil" },
+        { "@type": "Place", name: "Barrinha, Acaraú, Ceará, Brazil" },
         { "@type": "Place", name: "Jericoacoara, Ceará, Brazil" },
+        { "@type": "Place", name: "Tatajuba, Camocim, Ceará, Brazil" },
         { "@type": "Country", name: "Brazil" },
         { "@type": "Place", name: "Worldwide" },
       ],

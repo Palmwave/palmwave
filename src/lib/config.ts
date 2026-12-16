@@ -1,9 +1,13 @@
 // ---- Official Palmwave & Jhonanthan Phillips Contact Configuration ----
-// Edit WhatsApp digits below (international format, digits only, e.g. "5588999999999")
 export const SITE = {
   brandName: "Palmwave",
   founderName: "Jhonanthan Phillips",
-  whatsapp: "5588999999999",
+  whatsapp: "5588988652118",
+  whatsappDisplay: "+55 (88) 98865-2118",
+  linkedin: "https://www.linkedin.com/in/jhonanthan-phillips/",
+  linkedinHandle: "Jhonanthan Phillips",
+  instagramPersonal: "https://www.instagram.com/menezesphill/",
+  instagramPersonalHandle: "@menezesphill",
   instagram: "https://www.instagram.com/palmwave.ag",
   instagramHandle: "@palmwave.ag",
   email: "contato@palmwave.com.br",

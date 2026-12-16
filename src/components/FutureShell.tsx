@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import type { ReactNode } from "react";
 
 export default function FutureShell({
@@ -12,6 +13,13 @@ export default function FutureShell({
   intro: string;
   children: ReactNode;
 }) {
+  if (
+    process.env.NODE_ENV === "production" &&
+    process.env.ENABLE_FUTURE_PAGES !== "true"
+  ) {
+    notFound();
+  }
+
   return (
     <main className="min-h-screen bg-white text-graphite">
       <div className="bg-deep px-6 py-2.5 text-center font-display text-xs font-medium text-white">

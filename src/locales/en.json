@@ -134,5 +134,115 @@
       "playing": "Preá Vibes • Pause",
       "missing": "Add /public/audio/prea-vibes.mp3"
     }
+  },
+  "form": {
+    "step1Label": "1. Select your focus",
+    "step2Label": "2. Share a few details so I can prepare the right solution",
+    "namePlaceholder": "Your name *",
+    "originPlaceholder": "City / Country (e.g. Zurich, Switzerland)",
+    "contactPlaceholder": "Your WhatsApp or Email for reply",
+    "emailCta": "Send Briefing via Email",
+    "channelsTitle": "Direct Channels",
+    "personalIgLabel": "Jhonanthan (@menezesphill)",
+    "agencyIgLabel": "Palmwave (@palmwave.ag)",
+    "briefHeader": "Hi Jhonanthan! Here is my briefing from the Palmwave website:",
+    "labels": {
+      "topic": "Topic",
+      "name": "Name",
+      "origin": "From",
+      "replyTo": "Contact",
+      "field1": "Focus",
+      "field2": "Context",
+      "field3": "Timeline / Group",
+      "notes": "Details"
+    },
+    "tracks": [
+      {
+        "select1Label": "What does your business need?",
+        "select1": [
+          "Custom Website / Full-Stack Web App",
+          "Workflow Automation (n8n) & AI Integration",
+          "Brand Positioning & Social Media Strategy",
+          "Digital Architecture & Growth Consulting"
+        ],
+        "select2Label": "Project timeline",
+        "select2": [
+          "Ready to start now",
+          "Within 30–60 days",
+          "Planning / Exploring options"
+        ],
+        "inputPlaceholder": "Company name, website or @instagram",
+        "notesPlaceholder": "Tell me briefly about your business challenge and goals..."
+      },
+      {
+        "select1Label": "Kitesurfing level",
+        "select1": [
+          "Beginner — I want to learn safely",
+          "Intermediate — Progression & wind reading",
+          "Advanced — Downwinders & International Kite Trips",
+          "No kite — Looking for an authentic Preá & Jericoacoara trip"
+        ],
+        "select2Label": "What support do you need in Preá & Jericoacoara?",
+        "select2": [
+          "Kitesurf Coaching & Water Safety",
+          "Coaching + 4x4 Transfer & Trusted Accommodation",
+          "Complete Preá & Jericoacoara Itinerary & Local Guide",
+          "Group Downwinder / Global Kite Trip"
+        ],
+        "inputPlaceholder": "Estimated dates / month & number of travelers (e.g. Oct • 2 people)",
+        "notesPlaceholder": "Tell me about your trip plans to Preá / Jericoacoara and what experience you're looking for..."
+      },
+      {
+        "select1Label": "How can I help on the ground?",
+        "select1": [
+          "Land & Real Estate Opportunities in Preá / Jeri",
+          "Opening or Structuring a Local Business",
+          "Relocation / Long-Stay Safe Local Guidance",
+          "Tailored Concierge in the Jericoacoara Region"
+        ],
+        "select2Label": "Stage",
+        "select2": [
+          "Visiting the region soon",
+          "Researching remotely",
+          "Ready to move forward"
+        ],
+        "inputPlaceholder": "Expected timeframe or visit dates",
+        "notesPlaceholder": "Share what you are looking for in Preá or the Jericoacoara region..."
+      },
+      {
+        "select1Label": "Your core area",
+        "select1": [
+          "Full-Stack / AI & Automation Builder",
+          "Digital Strategist / Brand & Content",
+          "Connector / Hospitality & Tourism Partner",
+          "Investor / Venture Partner"
+        ],
+        "select2Label": "Collaboration format",
+        "select2": [
+          "Project collaboration",
+          "Join the Palmwave talent roster",
+          "Strategic partnership"
+        ],
+        "inputPlaceholder": "LinkedIn, GitHub, Portfolio or @instagram",
+        "notesPlaceholder": "Tell me what you build and how we can collaborate..."
+      },
+      {
+        "select1Label": "What's on your mind?",
+        "select1": [
+          "Electronic Music Curation / DJ Booking",
+          "Event Production in Preá & Jericoacoara",
+          "Hospitality & Bar Operations Consulting",
+          "Other Project or Idea"
+        ],
+        "select2Label": "Timing",
+        "select2": [
+          "Upcoming season / date set",
+          "Concept stage",
+          "Open conversation"
+        ],
+        "inputPlaceholder": "Location or event date (optional)",
+        "notesPlaceholder": "Share your idea, atmosphere, or project details..."
+      }
+    ]
   }
 }

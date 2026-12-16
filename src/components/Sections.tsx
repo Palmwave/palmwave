@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -8,7 +8,6 @@ import {
   Code2,
   Compass,
   GraduationCap,
-  Instagram,
   Landmark,
   Mail,
   MessageCircle,
@@ -19,6 +18,40 @@ import {
 import { useI18n } from "@/lib/i18n";
 import { SITE, waLink } from "@/lib/config";
 import MediaSlot from "./MediaSlot";
+
+const InstagramIcon = ({ className = "h-4 w-4" }: { className?: string }) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.85"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    className={className}
+    aria-hidden="true"
+  >
+    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+  </svg>
+);
+
+const LinkedinIcon = ({ className = "h-4 w-4" }: { className?: string }) => (
+  <svg
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="1.85"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    className={className}
+    aria-hidden="true"
+  >
+    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+    <rect width="4" height="12" x="2" y="9" />
+    <circle cx="4" cy="4" r="2" />
+  </svg>
+);
 
 const Eyebrow = ({
   children,
@@ -46,7 +79,6 @@ export function Hero() {
       id="top"
       className="relative overflow-hidden bg-white px-6 pb-20 pt-36 lg:pb-28 lg:pt-44"
     >
-      {/* Soft ambient gradient glow */}
       <div className="pointer-events-none absolute -right-24 top-16 h-[28rem] w-[28rem] rounded-full bg-palm/15 blur-3xl" />
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-14 lg:grid-cols-12">
@@ -63,7 +95,6 @@ export function Hero() {
           </h1>
 
           <div className="mt-6 flex gap-4">
-            {/* Minimalist vertical line inspired by the Palmwave palm trunk */}
             <span className="mt-1 hidden w-0.5 shrink-0 rounded-full bg-palm/60 sm:block" />
             <p className="max-w-xl text-base leading-relaxed text-graphite/80 sm:text-[17px]">
               {t.hero.subtitle}
@@ -86,10 +117,42 @@ export function Hero() {
               <ArrowRight className="h-4 w-4 text-palm" />
             </a>
           </div>
+
+          {/* Minimal quick social links */}
+          <div className="mt-8 flex flex-wrap items-center gap-5 text-xs font-medium text-graphite/65">
+            <a
+              href={SITE.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 transition hover:text-deep"
+            >
+              <LinkedinIcon className="h-3.5 w-3.5 text-palm" />
+              LinkedIn
+            </a>
+            <span className="h-3 w-px bg-deep/15" />
+            <a
+              href={SITE.instagramPersonal}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 transition hover:text-deep"
+            >
+              <InstagramIcon className="h-3.5 w-3.5 text-palm" />
+              {SITE.instagramPersonalHandle}
+            </a>
+            <span className="h-3 w-px bg-deep/15" />
+            <a
+              href={SITE.instagram}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 transition hover:text-deep"
+            >
+              <InstagramIcon className="h-3.5 w-3.5 text-palm" />
+              {SITE.instagramHandle}
+            </a>
+          </div>
         </div>
 
         <div className="lg:col-span-5">
-          {/* [MEDIA-HERO-01] — Drop /public/media/MEDIA-HERO-01.jpg */}
           <div className="relative">
             <MediaSlot
               slot="MEDIA-HERO-01"
@@ -106,7 +169,7 @@ export function Hero() {
                 className="h-4 w-auto"
               />
               <span className="font-display text-xs font-medium text-deep">
-                Preá, Ceará · Brasil
+                Preá · Jericoacoara · Brasil
               </span>
             </div>
           </div>
@@ -126,7 +189,6 @@ export function Identity() {
       <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_85%_15%,rgba(110,193,228,0.14),transparent_55%)]" />
 
       <div className="relative mx-auto grid max-w-6xl items-start gap-12 lg:grid-cols-12">
-        {/* Brand showcase column: negative logo on deep blue with generous breathing space */}
         <div className="flex flex-col justify-between lg:col-span-4">
           <div className="inline-flex w-fit items-center rounded-2xl border border-white/10 bg-white/[0.03] px-7 py-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -202,9 +264,7 @@ export function Pillars() {
                   </span>
                   <span
                     className={`rounded-full px-3 py-1 font-display text-[11px] font-medium ${
-                      on
-                        ? "bg-palm/15 text-palm"
-                        : "bg-mist text-deep/75"
+                      on ? "bg-palm/15 text-palm" : "bg-mist text-deep/75"
                     }`}
                   >
                     {item.tag}
@@ -247,7 +307,10 @@ export function Story() {
   const [open, setOpen] = useState<number>(0);
 
   return (
-    <section id="story" className="border-y border-deep/[0.06] bg-mist px-6 py-24 lg:py-32">
+    <section
+      id="story"
+      className="border-y border-deep/[0.06] bg-mist px-6 py-24 lg:py-32"
+    >
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-12">
         <div className="lg:col-span-5">
           <Eyebrow>{t.story.eyebrow}</Eyebrow>
@@ -257,7 +320,6 @@ export function Story() {
           <p className="mt-4 text-base leading-relaxed text-graphite/75">
             {t.story.subtitle}
           </p>
-          {/* Minimal palm symbol watermark */}
           <div className="mt-10 hidden items-center gap-3 lg:flex">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
@@ -267,13 +329,18 @@ export function Story() {
               className="h-12 w-auto opacity-75"
             />
             <span className="h-px w-12 bg-deep/15" />
-            <span className="font-display text-xs font-medium uppercase tracking-widest text-deep/50">
-              Preá • Worldwide
-            </span>
+            <a
+              href={SITE.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1.5 font-display text-xs font-medium uppercase tracking-widest text-deep/65 transition hover:text-deep"
+            >
+              <LinkedinIcon className="h-3.5 w-3.5 text-palm" />
+              LinkedIn Profile
+            </a>
           </div>
         </div>
 
-        {/* Vertical palm-trunk timeline */}
         <div className="relative lg:col-span-7">
           <span className="absolute bottom-6 left-6 top-6 hidden w-px bg-palm/45 sm:block" />
           <ol className="space-y-3.5">
@@ -361,15 +428,24 @@ export function Network() {
             <p className="mt-5 text-base leading-relaxed text-white/75 sm:text-[17px]">
               {t.network.desc}
             </p>
-            <a
-              href={waLink(`${t.ui.hello} ${t.ui.messages[3]}`)}
-              target="_blank"
-              rel="noreferrer"
-              className="mt-8 inline-flex items-center gap-2.5 rounded-full bg-palm px-7 py-3.5 font-display text-sm font-semibold text-deep transition hover:bg-white"
-            >
-              {t.network.cta}
-              <ArrowRight className="h-4 w-4" />
-            </a>
+            <div className="mt-8 flex flex-wrap items-center gap-3.5">
+              <a
+                href="#contact"
+                className="inline-flex items-center gap-2.5 rounded-full bg-palm px-7 py-3.5 font-display text-sm font-semibold text-deep transition hover:bg-white"
+              >
+                {t.network.cta}
+                <ArrowRight className="h-4 w-4" />
+              </a>
+              <a
+                href={SITE.linkedin}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 rounded-full border border-white/20 px-6 py-3.5 font-display text-sm font-medium text-white transition hover:border-palm hover:text-palm"
+              >
+                <LinkedinIcon className="h-4 w-4 text-palm" />
+                LinkedIn
+              </a>
+            </div>
           </div>
         </div>
       </div>
@@ -396,16 +472,28 @@ export function Gallery() {
               {t.gallery.title}
             </h2>
           </div>
-          <a
-            href={SITE.instagram}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-deep/15 px-5 py-2.5 font-display text-xs font-medium text-deep transition hover:border-palm hover:bg-mist"
-          >
-            <Instagram className="h-4 w-4 text-palm" />
-            {t.gallery.igCta}
-            <ArrowUpRight className="h-3.5 w-3.5 text-deep/60" />
-          </a>
+          <div className="flex flex-wrap items-center gap-2.5">
+            <a
+              href={SITE.instagramPersonal}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-deep/15 px-5 py-2.5 font-display text-xs font-medium text-deep transition hover:border-palm hover:bg-mist"
+            >
+              <InstagramIcon className="h-4 w-4 text-palm" />
+              {SITE.instagramPersonalHandle}
+              <ArrowUpRight className="h-3.5 w-3.5 text-deep/60" />
+            </a>
+            <a
+              href={SITE.instagram}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-2 rounded-full border border-deep/15 px-5 py-2.5 font-display text-xs font-medium text-deep transition hover:border-palm hover:bg-mist"
+            >
+              <InstagramIcon className="h-4 w-4 text-palm" />
+              {SITE.instagramHandle}
+              <ArrowUpRight className="h-3.5 w-3.5 text-deep/60" />
+            </a>
+          </div>
         </div>
 
         <div className="mt-12 grid grid-cols-2 items-start gap-4 md:grid-cols-4">
@@ -430,22 +518,57 @@ export function Gallery() {
   );
 }
 
+const inputCls =
+  "w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/40 focus:border-palm focus:bg-white/[0.07]";
+const selectCls =
+  "w-full rounded-xl border border-white/15 bg-[#172B3F] px-4 py-3 text-sm text-white outline-none transition focus:border-palm";
+
 export function ContactFooter() {
   const { t } = useI18n();
   const [topic, setTopic] = useState(0);
   const [name, setName] = useState("");
-  const [note, setNote] = useState("");
+  const [origin, setOrigin] = useState("");
+  const [replyContact, setReplyContact] = useState("");
+  const [sel1Idx, setSel1Idx] = useState(0);
+  const [sel2Idx, setSel2Idx] = useState(0);
+  const [contextVal, setContextVal] = useState("");
+  const [notes, setNotes] = useState("");
 
-  const topicMsg = t.ui.messages?.[topic] ?? t.contact.topics[topic];
-  const text = [
-    t.ui.hello,
-    `[${t.contact.topics[topic]}]`,
-    topicMsg,
-    note,
-    name && `— ${name}`,
-  ]
-    .filter(Boolean)
-    .join(" ");
+  // Reset sub-dropdown indices smoothly when switching topic tracks
+  useEffect(() => {
+    setSel1Idx(0);
+    setSel2Idx(0);
+  }, [topic]);
+
+  const track = t.form.tracks[topic] ?? t.form.tracks[0];
+  const sel1Text = track.select1[sel1Idx] ?? track.select1[0];
+  const sel2Text = track.select2[sel2Idx] ?? track.select2[0];
+
+  const buildBriefing = () => {
+    const L = t.form.labels;
+    const lines = [
+      t.form.briefHeader,
+      "",
+      `• ${L.topic}: ${t.contact.topics[topic]}`,
+      name.trim() && `• ${L.name}: ${name.trim()}`,
+      origin.trim() && `• ${L.origin}: ${origin.trim()}`,
+      replyContact.trim() && `• ${L.replyTo}: ${replyContact.trim()}`,
+      `• ${L.field1}: ${sel1Text}`,
+      `• ${L.field2}: ${sel2Text}`,
+      contextVal.trim() && `• ${L.field3}: ${contextVal.trim()}`,
+      notes.trim() && `• ${L.notes}: ${notes.trim()}`,
+    ].filter(Boolean);
+    return lines.join("\n");
+  };
+
+  const handleWhatsAppSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    window.open(waLink(buildBriefing()), "_blank", "noopener,noreferrer");
+  };
+
+  const mailHref = `mailto:${SITE.email}?subject=${encodeURIComponent(
+    `${t.contact.topics[topic]}${name.trim() ? ` — ${name.trim()}` : ""}`
+  )}&body=${encodeURIComponent(buildBriefing())}`;
 
   return (
     <footer
@@ -461,75 +584,259 @@ export function ContactFooter() {
           <p className="mt-3 text-base text-white/70">{t.contact.subtitle}</p>
         </div>
 
-        {/* Segmented topic pills (5 topics) */}
-        <div
-          className="mt-10 flex flex-wrap gap-2.5"
-          role="radiogroup"
-          aria-label={t.contact.title}
-        >
-          {t.contact.topics.map((label, i) => {
-            const on = topic === i;
-            return (
+        <div className="mt-12 grid items-start gap-10 lg:grid-cols-12">
+          {/* Dynamic Smart Briefing Form (8 cols) */}
+          <form
+            onSubmit={handleWhatsAppSubmit}
+            className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:col-span-8"
+          >
+            <p className="font-display text-xs font-semibold uppercase tracking-wider text-palm">
+              {t.form.step1Label}
+            </p>
+            <div
+              className="mt-3.5 flex flex-wrap gap-2"
+              role="radiogroup"
+              aria-label={t.contact.title}
+            >
+              {t.contact.topics.map((label, i) => {
+                const on = topic === i;
+                return (
+                  <button
+                    type="button"
+                    key={label}
+                    role="radio"
+                    aria-checked={on}
+                    onClick={() => setTopic(i)}
+                    className={`rounded-full border px-4 py-2.5 text-left font-display text-xs font-medium transition ${
+                      on
+                        ? "border-palm bg-palm text-deep shadow-sm"
+                        : "border-white/15 bg-white/[0.03] text-white/85 hover:border-palm/50"
+                    }`}
+                  >
+                    {label}
+                  </button>
+                );
+              })}
+            </div>
+
+            <div className="my-7 h-px w-full bg-white/10" />
+
+            <p className="font-display text-xs font-semibold uppercase tracking-wider text-palm">
+              {t.form.step2Label}
+            </p>
+
+            {/* Common visitor info */}
+            <div className="mt-4 grid gap-3.5 sm:grid-cols-3">
+              <input
+                required
+                value={name}
+                onChange={(e) => setName(e.target.value)}
+                placeholder={t.form.namePlaceholder}
+                className={inputCls}
+              />
+              <input
+                value={origin}
+                onChange={(e) => setOrigin(e.target.value)}
+                placeholder={t.form.originPlaceholder}
+                className={inputCls}
+              />
+              <input
+                value={replyContact}
+                onChange={(e) => setReplyContact(e.target.value)}
+                placeholder={t.form.contactPlaceholder}
+                className={inputCls}
+              />
+            </div>
+
+            {/* Dynamic track fields */}
+            <div className="mt-4 grid gap-3.5 sm:grid-cols-2">
+              <div>
+                <label className="mb-1.5 block text-xs font-medium text-white/65">
+                  {track.select1Label}
+                </label>
+                <select
+                  value={sel1Idx}
+                  onChange={(e) => setSel1Idx(Number(e.target.value))}
+                  className={selectCls}
+                >
+                  {track.select1.map((opt, idx) => (
+                    <option key={opt} value={idx}>
+                      {opt}
+                    </option>
+                  ))}
+                </select>
+              </div>
+
+              <div>
+                <label className="mb-1.5 block text-xs font-medium text-white/65">
+                  {track.select2Label}
+                </label>
+                <select
+                  value={sel2Idx}
+                  onChange={(e) => setSel2Idx(Number(e.target.value))}
+                  className={selectCls}
+                >
+                  {track.select2.map((opt, idx) => (
+                    <option key={opt} value={idx}>
+                      {opt}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            </div>
+
+            <div className="mt-3.5">
+              <input
+                value={contextVal}
+                onChange={(e) => setContextVal(e.target.value)}
+                placeholder={track.inputPlaceholder}
+                className={inputCls}
+              />
+            </div>
+
+            <div className="mt-3.5">
+              <textarea
+                rows={3}
+                value={notes}
+                onChange={(e) => setNotes(e.target.value)}
+                placeholder={track.notesPlaceholder}
+                className={inputCls}
+              />
+            </div>
+
+            <div className="mt-6 flex flex-wrap items-center gap-3.5">
               <button
-                key={label}
-                role="radio"
-                aria-checked={on}
-                onClick={() => setTopic(i)}
-                className={`rounded-full border px-5 py-3 text-left font-display text-xs font-medium transition sm:text-[13px] ${
-                  on
-                    ? "border-palm bg-palm text-deep shadow-sm"
-                    : "border-white/15 bg-white/[0.03] text-white/85 hover:border-palm/50"
-                }`}
+                type="submit"
+                className="inline-flex items-center gap-2.5 rounded-full bg-palm px-7 py-3.5 font-display text-sm font-semibold text-deep transition hover:bg-white"
               >
-                {label}
+                <Send className="h-4 w-4" />
+                {t.contact.cta}
               </button>
-            );
-          })}
-        </div>
 
-        <div className="mt-6 grid max-w-3xl gap-3 sm:grid-cols-2">
-          <input
-            value={name}
-            onChange={(e) => setName(e.target.value)}
-            placeholder={t.ui.name}
-            className="rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-white outline-none placeholder:text-white/40 focus:border-palm"
-          />
-          <input
-            value={note}
-            onChange={(e) => setNote(e.target.value)}
-            placeholder={t.ui.note}
-            className="rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3.5 text-sm text-white outline-none placeholder:text-white/40 focus:border-palm"
-          />
-        </div>
+              <a
+                href={mailHref}
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3.5 font-display text-xs font-medium text-white/80 transition hover:border-palm hover:text-palm"
+              >
+                <Mail className="h-4 w-4 text-palm" />
+                {t.form.emailCta}
+              </a>
+            </div>
+          </form>
 
-        <div className="mt-7 flex flex-wrap items-center gap-5">
-          <a
-            href={waLink(text)}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2.5 rounded-full bg-palm px-7 py-3.5 font-display text-sm font-semibold text-deep transition hover:bg-white"
-          >
-            <Send className="h-4 w-4" />
-            {t.contact.cta}
-          </a>
-          <a
-            href={`mailto:${SITE.email}?subject=${encodeURIComponent(
-              t.contact.topics[topic]
-            )}&body=${encodeURIComponent(text)}`}
-            className="inline-flex items-center gap-2 text-xs font-medium text-white/65 transition hover:text-palm"
-          >
-            <Mail className="h-4 w-4 text-palm" />
-            {SITE.email}
-          </a>
-          <a
-            href={SITE.instagram}
-            target="_blank"
-            rel="noreferrer"
-            className="inline-flex items-center gap-2 text-xs font-medium text-white/65 transition hover:text-palm"
-          >
-            <Instagram className="h-4 w-4 text-palm" />
-            {SITE.instagramHandle}
-          </a>
+          {/* Direct Channels Card (4 cols) */}
+          <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 sm:p-8 lg:col-span-4">
+            <p className="font-display text-xs font-semibold uppercase tracking-wider text-palm">
+              {t.form.channelsTitle}
+            </p>
+
+            <ul className="mt-5 space-y-4 text-sm">
+              <li>
+                <a
+                  href={waLink(t.ui.hello)}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition hover:border-palm/50"
+                >
+                  <span className="flex items-center gap-3">
+                    <MessageCircle className="h-4 w-4 text-palm" />
+                    <span>
+                      <span className="block font-display text-xs font-medium text-white">
+                        WhatsApp
+                      </span>
+                      <span className="text-xs text-white/60">
+                        {SITE.whatsappDisplay}
+                      </span>
+                    </span>
+                  </span>
+                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href={SITE.linkedin}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition hover:border-palm/50"
+                >
+                  <span className="flex items-center gap-3">
+                    <LinkedinIcon className="h-4 w-4 text-palm" />
+                    <span>
+                      <span className="block font-display text-xs font-medium text-white">
+                        LinkedIn
+                      </span>
+                      <span className="text-xs text-white/60">
+                        {SITE.linkedinHandle}
+                      </span>
+                    </span>
+                  </span>
+                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href={SITE.instagramPersonal}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition hover:border-palm/50"
+                >
+                  <span className="flex items-center gap-3">
+                    <InstagramIcon className="h-4 w-4 text-palm" />
+                    <span>
+                      <span className="block font-display text-xs font-medium text-white">
+                        Instagram
+                      </span>
+                      <span className="text-xs text-white/60">
+                        {t.form.personalIgLabel}
+                      </span>
+                    </span>
+                  </span>
+                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href={SITE.instagram}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition hover:border-palm/50"
+                >
+                  <span className="flex items-center gap-3">
+                    <InstagramIcon className="h-4 w-4 text-palm" />
+                    <span>
+                      <span className="block font-display text-xs font-medium text-white">
+                        Instagram
+                      </span>
+                      <span className="text-xs text-white/60">
+                        {t.form.agencyIgLabel}
+                      </span>
+                    </span>
+                  </span>
+                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                </a>
+              </li>
+
+              <li>
+                <a
+                  href={`mailto:${SITE.email}`}
+                  className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition hover:border-palm/50"
+                >
+                  <span className="flex items-center gap-3">
+                    <Mail className="h-4 w-4 text-palm" />
+                    <span>
+                      <span className="block font-display text-xs font-medium text-white">
+                        E-mail
+                      </span>
+                      <span className="text-xs text-white/60">{SITE.email}</span>
+                    </span>
+                  </span>
+                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                </a>
+              </li>
+            </ul>
+          </div>
         </div>
 
         {/* Minimalist brand footer bar */}

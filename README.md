@@ -1,6 +1,6 @@
 # Palmwave • Jhonanthan Phillips — Global Portfolio & Ecosystem Hub
 
-Website oficial e hub global de **Jhonanthan Phillips & Palmwave** (Next.js 14 App Router + TypeScript + Tailwind CSS + i18n em 7 idiomas: `EN`, `PT`, `DE`, `FR`, `ES`, `IT`, `NL`).
+Website oficial e hub global de **Jhonanthan Phillips & Palmwave** (Next.js 16 App Router + React 19 + TypeScript + Tailwind CSS + i18n em 7 idiomas: `EN`, `PT`, `DE`, `FR`, `ES`, `IT`, `NL`).
 
 ## Identidade Visual (Manual da Marca Palmwave)
 - **Cores:** Azul Neon Palmwave (`#6EC1E4`), Azul Profundo (`#1B3147`), Branco (`#FFFFFF`) e Cinza Escuro (`#2B2B2B`)
@@ -8,9 +8,11 @@ Website oficial e hub global de **Jhonanthan Phillips & Palmwave** (Next.js 14 A
 - **Ativos Oficiais:** `public/brand/` (`palmwave-logo.png`, `palmwave-logo-white.png`, `palmwave-icon.png` + variantes e favicon em `src/app/icon.png`)
 
 ## Configuração Rápida antes do Deploy
-1. **WhatsApp & Contatos (`src/lib/config.ts`):**
-   - Atualize `whatsapp` com seu número completo em formato internacional (apenas dígitos, ex.: `"5588999999999"`).
-   - Instagram (`@palmwave.ag`) e e-mail (`contato@palmwave.com.br`) já estão configurados.
+1. **Canais Oficiais (`src/lib/config.ts`):**
+   - WhatsApp: `+55 (88) 98865-2118`
+   - LinkedIn: `https://www.linkedin.com/in/jhonanthan-phillips/`
+   - Instagram Pessoal: `@menezesphill` | Instagram Agência: `@palmwave.ag`
+   - E-mail: `contato@palmwave.com.br`
 2. **Mídias da Landing Page V1 (`public/media/`):**
    - `public/media/MEDIA-HERO-01.jpg` (Foto principal Hero `4:5` ou `16:9`)
    - `public/media/MEDIA-V1-01.jpg` até `MEDIA-V1-04.jpg` (Galeria Visual)
@@ -19,7 +21,7 @@ Website oficial e hub global de **Jhonanthan Phillips & Palmwave** (Next.js 14 A
 
 ## Rotas
 - **Fase 1 (Pública em Produção):** `/` (`src/app/page.tsx`)
-- **Fase 2 (Esqueleto construído e oculto em produção via `src/middleware.ts`):**
+- **Fase 2 (Esqueleto construído e oculto em produção via `src/components/FutureShell.tsx`):**
   - `/kite-trips`
   - `/prea-hub`
   - `/digital-studio` (inclui showcase *Kite4Friends* + formulário *Talent Roster*)

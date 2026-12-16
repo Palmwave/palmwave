@@ -134,5 +134,115 @@
       "playing": "Preá Vibes • Pauze",
       "missing": "Voeg /public/audio/prea-vibes.mp3 toe"
     }
+  },
+  "form": {
+    "step1Label": "1. Kies je focus",
+    "step2Label": "2. Deel enkele details zodat ik de juiste oplossing kan voorbereiden",
+    "namePlaceholder": "Je naam *",
+    "originPlaceholder": "Stad / Land (bijv. Amsterdam, Nederland)",
+    "contactPlaceholder": "Je WhatsApp of E-mail voor antwoord",
+    "emailCta": "Verstuur Briefing per E-mail",
+    "channelsTitle": "Directe Kanalen",
+    "personalIgLabel": "Jhonanthan (@menezesphill)",
+    "agencyIgLabel": "Palmwave (@palmwave.ag)",
+    "briefHeader": "Hoi Jhonanthan! Hier is mijn briefing via de Palmwave-website:",
+    "labels": {
+      "topic": "Onderwerp",
+      "name": "Naam",
+      "origin": "Herkomst",
+      "replyTo": "Contact",
+      "field1": "Focus",
+      "field2": "Vorm",
+      "field3": "Periode / Groep",
+      "notes": "Details"
+    },
+    "tracks": [
+      {
+        "select1Label": "Wat heeft je bedrijf nodig?",
+        "select1": [
+          "Maatwerk Website / Full-Stack Web App",
+          "Workflow-automatisering (n8n) & AI",
+          "Merkpositionering & Social Media Strategie",
+          "Digitale Strategie & Groei-advies"
+        ],
+        "select2Label": "Planning",
+        "select2": [
+          "Klaar om te starten",
+          "Binnen 30–60 dagen",
+          "Oriënterend"
+        ],
+        "inputPlaceholder": "Bedrijfsnaam, website of @instagram",
+        "notesPlaceholder": "Vertel kort over de uitdaging van je bedrijf en je doelen..."
+      },
+      {
+        "select1Label": "Jouw kitesurf-niveau",
+        "select1": [
+          "Beginner — Veilig vanaf nul leren",
+          "Gemiddeld — Progressie & wind lezen",
+          "Gevorderd — Downwinders & Kite Trips",
+          "Geen kite — Authentieke reis naar Preá & Jericoacoara"
+        ],
+        "select2Label": "Welke begeleiding zoek je in Preá & regio Jericoacoara?",
+        "select2": [
+          "Kitesurflessen & Veiligheid op het Water",
+          "Lessen + 4x4-transfer & Betrouwbaar Verblijf",
+          "Complete Preá & Jericoacoara Reisroute & Lokale Gids",
+          "Groeps-downwinder / Internationale Kite Trip"
+        ],
+        "inputPlaceholder": "Reisperiode & aantal personen (bijv. Okt • 2 personen)",
+        "notesPlaceholder": "Vertel me over je reisplannen naar Preá / Jericoacoara..."
+      },
+      {
+        "select1Label": "Hoe kan ik lokaal helpen?",
+        "select1": [
+          "Grond & Vastgoedkansen in Preá / Jericoacoara",
+          "Lokaal Bedrijf Opzetten of Structureren",
+          "Lang Verblijf / Verhuizing met Veilige Begeleiding",
+          "Persoonlijke Concierge in de regio Jericoacoara"
+        ],
+        "select2Label": "Fase",
+        "select2": [
+          "Binnenkort in de regio",
+          "Op afstand aan het oriënteren",
+          "Klaar voor vervolgstappen"
+        ],
+        "inputPlaceholder": "Verwachte periode of reisdata",
+        "notesPlaceholder": "Vertel waar je naar op zoek bent in Preá of Jericoacoara..."
+      },
+      {
+        "select1Label": "Jouw specialisme",
+        "select1": [
+          "Full-Stack / AI & Automatisering Developer",
+          "Digitaal Strateeg / Branding & Content",
+          "Verbinder / Tourism & Hospitality Partner",
+          "Investeerder / Projectpartner"
+        ],
+        "select2Label": "Samenwerking",
+        "select2": [
+          "Projectsamenwerking",
+          "Palmwave Talent Roster",
+          "Strategisch partnerschap"
+        ],
+        "inputPlaceholder": "LinkedIn, GitHub, Portfolio of @instagram",
+        "notesPlaceholder": "Vertel wat je bouwt en hoe we kunnen samenwerken..."
+      },
+      {
+        "select1Label": "Wat is het idee?",
+        "select1": [
+          "Elektronische Muziekcuratie / DJ Set",
+          "Eventproductie in Preá & Jericoacoara",
+          "Hospitality & Bar Advies",
+          "Ander Project of Idee"
+        ],
+        "select2Label": "Timing",
+        "select2": [
+          "Datum / seizoen bekend",
+          "Conceptfase",
+          "Open gesprek"
+        ],
+        "inputPlaceholder": "Locatie of datum (optioneel)",
+        "notesPlaceholder": "Deel je idee, sfeer of projectdetails..."
+      }
+    ]
   }
 }

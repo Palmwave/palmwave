@@ -10,8 +10,8 @@ Website oficial e hub global de **Jhonanthan Phillips & Palmwave** (Next.js 16 A
 ## Configuração Rápida antes do Deploy
 1. **Canais Oficiais (`src/lib/config.ts`):**
    - WhatsApp: `+55 (88) 98865-2118`
-   - LinkedIn: `https://www.linkedin.com/in/jhonanthan-phillips/`
-   - Instagram Pessoal: `@menezesphill` | Instagram Agência: `@palmwave.ag`
+   - LinkedIn Pessoal: `https://www.linkedin.com/in/jhonanthan-phillips/` | LinkedIn Palmwave: `https://www.linkedin.com/company/palmwaveon`
+   - Instagram Pessoal: `@menezesphill`
    - E-mail: `contato@palmwave.com.br`
 2. **Mídias da Landing Page V1 (`public/media/`):**
    - `public/media/MEDIA-HERO-01.jpg` (Foto principal Hero `4:5` ou `16:9`)

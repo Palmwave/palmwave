@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import Navbar from "@/components/Navbar";
 import MusicPlayer from "@/components/MusicPlayer";
+import WebMcpProvider from "@/components/WebMcpProvider";
 import {
   Hero,
   WindTicker,
@@ -66,7 +67,7 @@ const jsonLd = {
         { "@type": "Place", name: "Worldwide" },
       ],
       availableLanguage: ["en", "pt-BR", "de", "fr", "es", "it", "nl"],
-      sameAs: [SITE.instagram, SITE.linkedin, SITE.instagramPersonal],
+      sameAs: [SITE.linkedinCompany, SITE.linkedin, SITE.instagramPersonal],
       contactPoint: {
         "@type": "ContactPoint",
         telephone: "+55-88-98865-2118",
@@ -104,7 +105,7 @@ const jsonLd = {
         name: "Praia do Preá, Ceará, Brazil",
       },
       url: SITE.siteUrl,
-      sameAs: [SITE.linkedin, SITE.instagramPersonal, SITE.instagram],
+      sameAs: [SITE.linkedin, SITE.linkedinCompany, SITE.instagramPersonal],
     },
     {
       "@type": "WebSite",
@@ -148,8 +149,11 @@ export default function Home() {
     <main>
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+        }}
       />
+      <WebMcpProvider />
       <Navbar />
       <Hero mediaMap={mediaMap} />
       <WindTicker />

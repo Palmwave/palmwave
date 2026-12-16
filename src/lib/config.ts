@@ -16,10 +16,10 @@ export const SITE = {
   whatsappDisplay: "+55 (88) 98865-2118",
   linkedin: "https://www.linkedin.com/in/jhonanthan-phillips/",
   linkedinHandle: "Jhonanthan Phillips",
+  linkedinCompany: "https://www.linkedin.com/company/palmwaveon",
+  linkedinCompanyHandle: "Palmwave",
   instagramPersonal: "https://www.instagram.com/menezesphill/",
   instagramPersonalHandle: "@menezesphill",
-  instagram: "https://www.instagram.com/palmwave.ag",
-  instagramHandle: "@palmwave.ag",
   email: "contato@palmwave.com.br",
   // Drop an MP3 loop at /public/audio/prea-vibes.mp3
   audioSrc: "/audio/prea-vibes.mp3",

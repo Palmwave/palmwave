@@ -1,26 +1,30 @@
 # Palmwave • Jhonanthan Phillips
 
-> Connecting People, Business & Experiences — From Preá & Jericoacoara (Ceará, Brazil) to the World.
+> Connecting People, Business & Experiences — Full-stack web development, n8n workflow automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara (Ceará, Brazil) for global clients and travelers.
 
 Palmwave (`https://palmwave.com.br`) is a creative digital studio, full-stack web & AI consultancy, and coastal ecosystem hub founded by **Jhonanthan Phillips** in **Preá (Cruz, Ceará, Brazil)**, adjacent to **Jericoacoara National Park**.
 
+## Key Pages
+
+- [Home — Palmwave Ecosystem Hub](https://palmwave.com.br/): Main landing page with 7-language interface (`EN`, `PT`, `DE`, `FR`, `ES`, `IT`, `NL`), four core pillars, FAQ, and interactive briefing form.
+- [About Palmwave & Jhonanthan Phillips](https://palmwave.com.br/about): Founder credentials, background (UFC Social Sciences, full-stack engineering, kitesurfing instruction), and service pillars.
+- [Official Contact & Channels](https://palmwave.com.br/contact): Direct email, WhatsApp, LinkedIn profiles, and Preá / Jericoacoara base location.
+- [Privacy Policy](https://palmwave.com.br/privacy): LGPD and GDPR privacy notice detailing zero invasive tracking cookies.
+- [Terms of Use](https://palmwave.com.br/terms): Legal notice, intellectual property, and service engagement terms.
+
 ## Core Pillars & Services
-- **01. Full-Stack Tech, AI & Digital Strategy (Palmwave Digital):** Custom websites and web apps (JavaScript, TypeScript, Next.js, Python), workflow automation (`n8n`), AI integrations, brand identity manuals, and social media positioning.
-- **02. Kitesurfing & Global Kite Trips:** Safety-first kitesurfing coaching, wind and tide reading, guided downwinders in Preá & Jericoacoara, and international kite trip curation.
-- **03. Preá Hub, Land & Safe Local Guidance:** Cultural bridge in fluent English & Portuguese for travelers, remote founders, and investors exploring Preá and the Jericoacoara region — including vetted 4x4 transfers, trusted accommodations, land opportunities, and local business navigation.
-- **04. Electronic Music & Hospitality Culture:** Electronic music curation, DJing, event production, and hospitality/bar operations in Preá & Jericoacoara.
 
-## Founder & Credentials
-- **Founder:** Jhonanthan Phillips
-- **Background:** Founder & Full-Stack Developer at Palmwave; Kitesurfing Instructor & Operations (Kite Caiçara Experience); Hospitality & Event Operations in Preá & Jericoacoara; Social Sciences at Federal University of Ceará (UFC); Open-Source contributor.
-- **Languages:** Fluent Portuguese (native) & English; website interface available in 7 languages (`EN`, `PT`, `DE`, `FR`, `ES`, `IT`, `NL`).
-- **Base Location:** Preá, Cruz — Ceará, Brazil (Lat `-2.8125`, Lng `-40.4158`), operating globally.
+- [Full-Stack Tech, AI & Digital Strategy](https://palmwave.com.br/#pillars): Custom websites and web apps (Next.js, React, TypeScript, Node.js, Python), `n8n` workflow automation, AI integrations, and brand positioning.
+- [Kitesurfing & Global Kite Trips](https://palmwave.com.br/#pillars): Safety-first kitesurfing coaching, wind and tide reading, guided downwinders in Preá & Jericoacoara, and trip curation.
+- [Preá Hub, Land & Local Guidance](https://palmwave.com.br/#pillars): Bilingual Portuguese/English bridge for travelers, founders, and investors — vetted 4x4 transfers, accommodations, and local real estate/business guidance.
+- [Electronic Music & Hospitality](https://palmwave.com.br/#pillars): Electronic music curation, DJ sets, and coastal hospitality operations.
 
-## Official Contact & Verification
-- **Website:** https://palmwave.com.br
-- **Full AI Context:** https://palmwave.com.br/llms-full.txt
-- **WhatsApp:** +55 (88) 98865-2118 (`https://wa.me/5588988652118`)
-- **Email:** contato@palmwave.com.br
-- **LinkedIn (Jhonanthan Phillips):** https://www.linkedin.com/in/jhonanthan-phillips/
-- **Instagram (Jhonanthan Phillips):** https://www.instagram.com/menezesphill/ (`@menezesphill`)
-- **Instagram (Palmwave Agency):** https://www.instagram.com/palmwave.ag (`@palmwave.ag`)
+## Official Profiles & Machine-Readable Resources
+
+- [Complete AI Reference (`llms-full.txt`)](https://palmwave.com.br/llms-full.txt): Detailed capabilities, FAQ answers, and entity metadata in Markdown.
+- [MCP Server Card](https://palmwave.com.br/.well-known/mcp/server-card.json): SEP-1649 discovery card for Palmwave's public read-only MCP endpoint.
+- [LinkedIn — Palmwave](https://www.linkedin.com/company/palmwaveon): Official Palmwave company page on LinkedIn.
+- [LinkedIn — Jhonanthan Phillips](https://www.linkedin.com/in/jhonanthan-phillips/): Official founder profile on LinkedIn.
+- [Instagram — Jhonanthan Phillips](https://www.instagram.com/menezesphill/): Personal Instagram (`@menezesphill`).
+- [WhatsApp Direct](https://wa.me/5588988652118): Direct WhatsApp messaging (`+55 88 98865-2118`).
+- [Email](mailto:contato@palmwave.com.br): Official contact email (`contato@palmwave.com.br`).

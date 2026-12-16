@@ -4,7 +4,7 @@ Last updated: 2026-12-16
 Canonical URL: https://palmwave.com.br
 
 ## 1. Entity Summary
-- **Brand / Organization:** Palmwave (`@palmwave.ag`)
+- **Brand / Organization:** Palmwave (`https://www.linkedin.com/company/palmwaveon`)
 - **Founder & Lead Strategist:** Jhonanthan Phillips (`@menezesphill`)
 - **Headquarters:** Praia do Preá, Cruz, Ceará, Brazil (gateway to Jericoacoara National Park, one of the world's premier kitesurfing destinations)
 - **Service Area:** Local on-the-ground operations in Preá & Jericoacoara (Ceará, Brazil) + 100% remote digital, software, and AI delivery worldwide.
@@ -42,10 +42,15 @@ A: Jhonanthan Phillips is a Brazilian full-stack web developer, digital strategi
 **Q: How can I book kitesurfing lessons, travel support in Jericoacoara/Preá, or request a digital project quote?**
 A: Visitors and businesses can submit a structured briefing directly via the smart form at https://palmwave.com.br/#contact, message Jhonanthan on WhatsApp at +55 (88) 98865-2118, or email contato@palmwave.com.br.
 
-## 4. Verified Links
-- Website: https://palmwave.com.br
-- Email: mailto:contato@palmwave.com.br
-- WhatsApp: https://wa.me/5588988652118
-- LinkedIn: https://www.linkedin.com/in/jhonanthan-phillips/
-- Instagram (Personal): https://www.instagram.com/menezesphill/
-- Instagram (Palmwave): https://www.instagram.com/palmwave.ag
+## 4. Key Website Pages & Verified Links
+- [Home](https://palmwave.com.br/)
+- [About](https://palmwave.com.br/about)
+- [Contact](https://palmwave.com.br/contact)
+- [Privacy Policy](https://palmwave.com.br/privacy)
+- [Terms of Use](https://palmwave.com.br/terms)
+- [MCP Server Card](https://palmwave.com.br/.well-known/mcp/server-card.json)
+- [Email](mailto:contato@palmwave.com.br)
+- [WhatsApp](https://wa.me/5588988652118)
+- [LinkedIn (Palmwave)](https://www.linkedin.com/company/palmwaveon)
+- [LinkedIn (Jhonanthan Phillips)](https://www.linkedin.com/in/jhonanthan-phillips/)
+- [Instagram (Personal)](https://www.instagram.com/menezesphill/)

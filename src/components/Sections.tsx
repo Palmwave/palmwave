@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -161,13 +162,13 @@ export function Hero({
             </a>
             <span className="h-3 w-px bg-deep/15" />
             <a
-              href={SITE.instagram}
+              href={SITE.linkedinCompany}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-1.5 transition hover:-translate-y-0.5 hover:text-deep"
             >
-              <InstagramIcon className="h-3.5 w-3.5 text-palm" />
-              {SITE.instagramHandle}
+              <LinkedinIcon className="h-3.5 w-3.5 text-palm" />
+              {SITE.linkedinCompanyHandle}
             </a>
           </div>
         </div>
@@ -591,13 +592,13 @@ export function Gallery({
               <ArrowUpRight className="h-3.5 w-3.5 text-deep/60 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
             <a
-              href={SITE.instagram}
+              href={SITE.linkedinCompany}
               target="_blank"
               rel="noreferrer"
               className="group inline-flex items-center gap-2 rounded-full border border-deep/15 px-5 py-2.5 font-display text-xs font-medium text-deep transition hover:-translate-y-0.5 hover:border-palm hover:bg-mist"
             >
-              <InstagramIcon className="h-4 w-4 text-palm" />
-              {SITE.instagramHandle}
+              <LinkedinIcon className="h-4 w-4 text-palm" />
+              {SITE.linkedinCompanyHandle}
               <ArrowUpRight className="h-3.5 w-3.5 text-deep/60 transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
             </a>
           </div>
@@ -981,19 +982,19 @@ export function ContactFooter() {
 
                 <li>
                   <a
-                    href={SITE.instagram}
+                    href={SITE.linkedinCompany}
                     target="_blank"
                     rel="noreferrer"
                     className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition-all duration-300 hover:-translate-y-0.5 hover:border-palm/50 hover:bg-white/[0.05]"
                   >
                     <span className="flex items-center gap-3">
-                      <InstagramIcon className="h-4 w-4 text-palm" />
+                      <LinkedinIcon className="h-4 w-4 text-palm" />
                       <span>
                         <span className="block font-display text-xs font-medium text-white">
-                          Instagram
+                          LinkedIn
                         </span>
                         <span className="text-xs text-white/65">
-                          {t.form.agencyIgLabel}
+                          {t.form.agencyLinkedinLabel}
                         </span>
                       </span>
                     </span>
@@ -1040,7 +1041,24 @@ export function ContactFooter() {
             <span className="h-4 w-px bg-white/15" />
             <span className="text-xs text-white/60">{t.footer.tagline}</span>
           </div>
-          <p className="text-xs text-white/55">{t.footer.copyright}</p>
+          <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-white/65">
+            <nav aria-label="Company and Legal" className="flex flex-wrap items-center gap-4">
+              <Link href="/about" className="transition hover:text-palm">
+                About
+              </Link>
+              <Link href="/contact" className="transition hover:text-palm">
+                Contact
+              </Link>
+              <Link href="/privacy" className="transition hover:text-palm">
+                Privacy
+              </Link>
+              <Link href="/terms" className="transition hover:text-palm">
+                Terms
+              </Link>
+            </nav>
+            <span className="hidden h-3 w-px bg-white/15 sm:inline-block" />
+            <p className="text-xs text-white/55">{t.footer.copyright}</p>
+          </div>
         </div>
       </div>
     </footer>

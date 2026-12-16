@@ -29,7 +29,7 @@ export default function RosterForm() {
   const submit = (e: React.FormEvent) => {
     e.preventDefault();
     const msg = `Palmwave Talent Roster Application\nName: ${f.name}\nEmail: ${f.email}\nRole: ${f.role}\nSkills: ${f.skills}\nPortfolio: ${f.link}\nAvailability: ${f.availability}\nAbout: ${f.about}`;
-    window.open(waLink(msg), "_blank");
+    window.open(waLink(msg), "_blank", "noopener,noreferrer");
   };
 
   return (

@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import MusicPlayer from "@/components/MusicPlayer";
 import {
   Hero,
+  WindTicker,
   Identity,
   Pillars,
   Story,
@@ -151,6 +152,7 @@ export default function Home() {
       />
       <Navbar />
       <Hero mediaMap={mediaMap} />
+      <WindTicker />
       <Identity />
       <Pillars />
       <Story />

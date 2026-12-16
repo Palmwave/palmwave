@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "philosophy": "Philosophie",
+    "pillars": "Bereiche",
+    "story": "Profil",
+    "network": "Netzwerk",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "badge": "PREÁ, BRASILIEN • WELTWEIT VERNETZT",
+    "title": "Menschen, Business & Erlebnisse verbinden.",
+    "subtitle": "Ich bin Jhonanthan Phillips — Full-Stack-Webentwickler, Stratege, Kitesurf-Lehrer und Gründer von Palmwave. Was als digitales Studio begann, ist heute ein Ökosystem aus guter Energie, echten Verbindungen und klarer Umsetzung.",
+    "ctaPrimary": "Gespräch starten",
+    "ctaSecondary": "Ökosystem entdecken",
+    "musicLabel": "Preá Vibes • Anhören"
+  },
+  "identity": {
+    "eyebrow": "DIE IDENTITÄT",
+    "title": "Palmwave und ich gehen Hand in Hand.",
+    "p1": "Ich habe Palmwave ursprünglich für meine Arbeit als Full-Stack-Webentwickler gegründet. Mit der Zeit sind meine persönliche Identität und die Marke zu einer Einheit verschmolzen.",
+    "p2": "Unternehmenswachstum und unvergessliche Reisen hängen direkt von der Energie ab, die man investiert. Heute verbindet Palmwave Technologie, kulturelles Verständnis, Kitesurfen und sichere Netzwerke — von Preá in die ganze Welt.",
+    "quote": "Gute Energie schafft stärkere Unternehmen, sicherere Abenteuer und nachhaltige Partnerschaften."
+  },
+  "pillars": {
+    "eyebrow": "VIER SÄULEN, EINE VISION",
+    "title": "Wo Strategie auf echte Erfahrung trifft",
+    "items": [
+      {
+        "num": "01",
+        "title": "Full-Stack Tech, KI & Digitale Strategie",
+        "tag": "Palmwave Digital",
+        "desc": "Maßgeschneiderte Websites, Workflow-Automatisierung (n8n), KI-Lösungen und klare Markenpositionierung."
+      },
+      {
+        "num": "02",
+        "title": "Kitesurfen & Globale Kite Trips",
+        "tag": "Auf dem Wasser",
+        "desc": "Professionelles Kitesurf-Coaching mit Fokus auf Sicherheit auf dem Wasser und begleitete Kite Trips weltweit."
+      },
+      {
+        "num": "03",
+        "title": "Preá Hub, Grundstücke & Sicherheit vor Ort",
+        "tag": "Lokales Vertrauen",
+        "desc": "Brückenbauer im Kitesurf-Mekka Brasiliens — geprüfte Grundstücksmöglichkeiten, Hospitality und sichere Begleitung für internationale Gäste."
+      },
+      {
+        "num": "04",
+        "title": "Elektronische Musik & Kultur",
+        "tag": "Der Vibe",
+        "desc": "Musik-Kuration, DJing und Events, die Menschen durch die richtige Atmosphäre zusammenbringen."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "ERFAHRUNG & HINTERGRUND",
+    "title": "Multidisziplinär aus Überzeugung",
+    "subtitle": "Technische Architektur, kulturelle Sicherheit im Umgang mit Einheimischen und Gästen sowie operative Umsetzung.",
+    "highlights": [
+      {
+        "role": "Gründer & Full-Stack-Webentwickler",
+        "org": "Palmwave",
+        "detail": "Webentwicklung (JavaScript/Python), KI-Geschäftslösungen, Automatisierung und digitale Wachstumsstrategien."
+      },
+      {
+        "role": "Kitesurf-Lehrer & Operations",
+        "org": "Kite Caiçara Experience & Global Trips",
+        "detail": "Sicherheitsorientiertes Coaching auf dem Wasser und internationale Gästebetreuung."
+      },
+      {
+        "role": "Hospitality, Events & Musik",
+        "org": "Preá & Jericoacoara",
+        "detail": "Service-Management, Bar-Operations und elektronische Musik-Events."
+      },
+      {
+        "role": "Akademische & Technische Basis",
+        "org": "UFC & Open-Source",
+        "detail": "Sozialwissenschaften (Federal University of Ceará), Digital Marketing & Open-Source-Entwicklung. Fließend in Englisch & Portugiesisch."
+      }
+    ]
+  },
+  "network": {
+    "eyebrow": "GEMEINSAM BAUEN",
+    "title": "Für Macher, Strategen & Netzwerker",
+    "desc": "Große Projekte entstehen, wenn die richtigen Menschen zusammenkommen. Wenn du digital baust, Strategie verstehst oder Menschen verbindest — lass uns sprechen.",
+    "cta": "Teil des Netzwerks werden"
+  },
+  "gallery": {
+    "eyebrow": "VISUELLES ARCHIV",
+    "title": "Leben, Wind & Projekte in Bewegung",
+    "igCta": "Auf Instagram folgen"
+  },
+  "contact": {
+    "eyebrow": "KONTAKT",
+    "title": "Was bauen wir als Nächstes?",
+    "subtitle": "Wähle ein Thema für eine direkte Nachricht.",
+    "topics": [
+      "Website, Tech & Automatisierung (Palmwave)",
+      "Kitesurf-Kurse & Kite Trips",
+      "Grundstücke in Preá & Lokale Begleitung",
+      "Zusammenarbeit / Netzwerk",
+      "Musik, Events & Weitere Ideen"
+    ],
+    "cta": "Nachricht per WhatsApp senden"
+  },
+  "footer": {
+    "copyright": "© 2026 Palmwave • Jhonanthan Phillips. Alle Rechte vorbehalten.",
+    "tagline": "Mit Klarheit aufgebaut in Preá, Ceará — weltweit verbunden."
+  },
+  "ui": {
+    "soon": "Bald",
+    "kite": "Kite Trips",
+    "hub": "Preá Hub",
+    "studio": "Digital Studio",
+    "sound": "Sound Gallery",
+    "cta": "Schreib mir",
+    "hello": "Hallo Jhonanthan!",
+    "name": "Dein Name",
+    "note": "Noch etwas? (optional)",
+    "email": "Lieber per E-Mail?",
+    "messages": [
+      "Ich möchte über ein Website-, Automatisierungs- oder KI-Projekt sprechen.",
+      "Ich interessiere mich für Kitesurf-Coaching oder einen Kite Trip.",
+      "Ich möchte mehr über Land- oder Geschäftsmöglichkeiten in Preá erfahren.",
+      "Ich würde gerne dem Netzwerk beitreten oder an einem Projekt mitarbeiten.",
+      "Ich möchte über Musik, Events oder eine andere Idee sprechen."
+    ],
+    "captions": [
+      "Downwind-Sessions",
+      "Lagunen von Preá",
+      "Goldene Stunde",
+      "Gute Menschen"
+    ],
+    "music": {
+      "playing": "Preá Vibes • Pause",
+      "missing": "Füge /public/audio/prea-vibes.mp3 hinzu"
+    }
+  }
+}

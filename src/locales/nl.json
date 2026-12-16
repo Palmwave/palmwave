@@ -1,0 +1,138 @@
+{
+  "nav": {
+    "philosophy": "Filosofie",
+    "pillars": "Pijlers",
+    "story": "Ervaring",
+    "network": "Netwerk",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "PREÁ, BRAZILIË • WERELDWIJD BEREIK",
+    "title": "Mensen, Business & Ervaringen Verbinden.",
+    "subtitle": "Ik ben Jhonanthan Phillips — full-stack webdeveloper, strateeg, kitesurf-instructeur en oprichter van Palmwave. Wat begon als een digitale studio groeide uit tot een ecosysteem gebouwd op goede energie, menselijke connectie en daadkracht.",
+    "ctaPrimary": "Start een Gesprek",
+    "ctaSecondary": "Ontdek het Ecosysteem",
+    "musicLabel": "Preá Vibes • Luister"
+  },
+  "identity": {
+    "eyebrow": "DE IDENTITEIT",
+    "title": "Palmwave en Ik Lopen Hand in Hand.",
+    "p1": "Ik heb Palmwave oorspronkelijk opgericht voor mijn werk als full-stack webdeveloper en digitale oplossingen. Inmiddels zijn mijn persoonlijke identiteit en het merk volledig samengesmolten.",
+    "p2": "Bedrijfsgroei en bijzondere reizen hangen direct samen met de energie die je erin stopt. Vandaag gaat Palmwave veel verder dan websites bouwen: het verbindt technologie, lokale cultuurkennis, kitesurfen en betrouwbare connecties van Preá naar de rest van de wereld.",
+    "quote": "Goede energie bouwt sterkere bedrijven, veiligere avonturen en duurzame samenwerkingen."
+  },
+  "pillars": {
+    "eyebrow": "VIER PIJLERS, ÉÉN VISIE",
+    "title": "Waar Strategie en Praktijkervaring Samenkomen",
+    "items": [
+      {
+        "num": "01",
+        "title": "Full-Stack Tech, AI & Digitale Strategie",
+        "tag": "Palmwave Digital",
+        "desc": "Maatwerk websites, workflow-automatisering (n8n), AI-integraties en scherpe merkpositionering."
+      },
+      {
+        "num": "02",
+        "title": "Kitesurfen & Wereldwijde Kite Trips",
+        "tag": "Op het Water",
+        "desc": "Professionele kitesurflessen met focus op veiligheid op het water, windkennis en begeleide internationale kite trips."
+      },
+      {
+        "num": "03",
+        "title": "Preá Hub, Grond & Veilige Begeleiding",
+        "tag": "Lokaal Vertrouwen",
+        "desc": "De brug tussen culturen in het kitesurf-mekka van Brazilië — grondkansen, hospitality en betrouwbare lokale begeleiding."
+      },
+      {
+        "num": "04",
+        "title": "Elektronische Muziek & Cultuur",
+        "tag": "De Vibe",
+        "desc": "Muziekcuratie, DJing en evenementen die mensen samenbrengen rond de juiste sfeer."
+      }
+    ]
+  },
+  "story": {
+    "eyebrow": "ACHTERGROND & ERVARING",
+    "title": "Multidisciplinair van Nature",
+    "subtitle": "Technische architectuur, cultureel gevoel voor zowel locals als reizigers, en hands-on uitvoering.",
+    "highlights": [
+      {
+        "role": "Oprichter & Full-Stack Webdeveloper",
+        "org": "Palmwave",
+        "detail": "Webarchitectuur (JavaScript/Python), AI-oplossingen, automatisering en digitale groeistrategie."
+      },
+      {
+        "role": "Kitesurf-instructeur & Operations",
+        "org": "Kite Caiçara Experience & Global Trips",
+        "detail": "Veiligheidsgerichte coaching op het water, internationale gastvrijheid en trip-organisatie."
+      },
+      {
+        "role": "Hospitality, Events & Muziek",
+        "org": "Preá & Jericoacoara",
+        "detail": "Servicemanagement, bar-operations en elektronische muziekevenementen."
+      },
+      {
+        "role": "Academische & Technische Basis",
+        "org": "UFC & Open-Source Ecosysteem",
+        "detail": "Sociale Wetenschappen (Federal University of Ceará), Digital Marketing en Open-Source ontwikkeling. Vloeiend in Engels & Portugees."
+      }
+    ]
+  },
+  "network": {
+    "eyebrow": "BOUW MEE",
+    "title": "Op Zoek naar Bouwers, Strategen & Verbinders",
+    "desc": "Grote projecten ontstaan wanneer de juiste mensen elkaar ontmoeten. Bouw je digitale producten, beheers je strategie of verbind je kansen — laten we praten.",
+    "cta": "Sluit je aan bij het Netwerk"
+  },
+  "gallery": {
+    "eyebrow": "VISUEEL ARCHIEF",
+    "title": "Leven, Wind & Projecten in Beweging",
+    "igCta": "Volg de reis op Instagram"
+  },
+  "contact": {
+    "eyebrow": "LATEN WE VERBINDEN",
+    "title": "Wat Gaan We Samen Bouwen?",
+    "subtitle": "Kies hieronder een onderwerp om direct een gesprek te starten.",
+    "topics": [
+      "Website, Tech & Automatisering (Palmwave)",
+      "Kitesurflessen & Kite Trips",
+      "Grond in Preá & Lokale Begeleiding",
+      "Samenwerken / Join the Team",
+      "Muziek, Events & Andere Ideeën"
+    ],
+    "cta": "Stuur Bericht via WhatsApp"
+  },
+  "footer": {
+    "copyright": "© 2026 Palmwave • Jhonanthan Phillips. Alle rechten voorbehouden.",
+    "tagline": "Met intentie gebouwd in Preá, Ceará — wereldwijd verbonden."
+  },
+  "ui": {
+    "soon": "Binnenkort",
+    "kite": "Kite Trips",
+    "hub": "Preá Hub",
+    "studio": "Digital Studio",
+    "sound": "Sound Gallery",
+    "cta": "Laten we praten",
+    "hello": "Hoi Jhonanthan!",
+    "name": "Je naam",
+    "note": "Nog iets? (optioneel)",
+    "email": "Liever e-mail?",
+    "messages": [
+      "Ik wil graag praten over een website-, automatiserings- of AI-project.",
+      "Ik ben geïnteresseerd in kitesurfcoaching of een kite trip.",
+      "Ik wil meer weten over grond- of zakelijke kansen in Preá.",
+      "Ik sluit graag aan bij het netwerk of werk samen aan een project.",
+      "Ik wil graag praten over muziek, events of een ander idee."
+    ],
+    "captions": [
+      "Downwind-sessies",
+      "Lagunes van Preá",
+      "Gouden uur",
+      "Goede mensen"
+    ],
+    "music": {
+      "playing": "Preá Vibes • Pauze",
+      "missing": "Voeg /public/audio/prea-vibes.mp3 toe"
+    }
+  }
+}

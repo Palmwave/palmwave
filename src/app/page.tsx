@@ -3,6 +3,7 @@ import path from "node:path";
 import Navbar from "@/components/Navbar";
 import MusicPlayer from "@/components/MusicPlayer";
 import WebMcpProvider from "@/components/WebMcpProvider";
+import type { MediaAsset } from "@/components/MediaSlot";
 import {
   Hero,
   WindTicker,
@@ -25,11 +26,35 @@ const SLOTS = [
   "MEDIA-V1-04",
 ] as const;
 
-function getAvailableMedia(): Record<string, boolean> {
+const VIDEO_EXTS = ["mp4", "webm"] as const;
+const IMAGE_EXTS = ["webp", "jpg", "jpeg", "png"] as const;
+
+function getAvailableMedia(): Record<string, MediaAsset | null> {
   const mediaDir = path.join(process.cwd(), "public", "media");
-  const out: Record<string, boolean> = {};
+  const out: Record<string, MediaAsset | null> = {};
+
   for (const slot of SLOTS) {
-    out[slot] = fs.existsSync(path.join(mediaDir, `${slot}.jpg`));
+    const posterExt = IMAGE_EXTS.find((ext) =>
+      fs.existsSync(path.join(mediaDir, `${slot}.${ext}`))
+    );
+    const videoExt = VIDEO_EXTS.find((ext) =>
+      fs.existsSync(path.join(mediaDir, `${slot}.${ext}`))
+    );
+
+    if (videoExt) {
+      out[slot] = {
+        src: `/media/${slot}.${videoExt}`,
+        kind: "video",
+        poster: posterExt ? `/media/${slot}.${posterExt}` : undefined,
+      };
+    } else if (posterExt) {
+      out[slot] = {
+        src: `/media/${slot}.${posterExt}`,
+        kind: "image",
+      };
+    } else {
+      out[slot] = null;
+    }
   }
   return out;
 }
@@ -119,7 +144,7 @@ const jsonLd = {
       "@type": "WebPage",
       "@id": `${SITE.siteUrl}/#webpage`,
       url: SITE.siteUrl,
-      name: "Palmwave • Jhonanthan Phillips — Connecting People, Business & Experiences",
+      name: "Palmwave • Jhonanthan Phillips · Connecting People, Business & Experiences",
       isPartOf: { "@id": `${SITE.siteUrl}/#website` },
       about: { "@id": `${SITE.siteUrl}/#organization` },
       author: { "@id": `${SITE.siteUrl}/#person` },

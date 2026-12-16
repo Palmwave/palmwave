@@ -1,6 +1,6 @@
 import { Camera, Video, Ruler } from "lucide-react";
 
-/** Visual Media Blueprint Placeholder Box — used for every media container on Phase 2 pages. */
+/** Visual Media Blueprint Placeholder Box - used for every media container on Phase 2 pages. */
 export default function MediaBlueprint({
   id,
   format,

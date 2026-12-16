@@ -28,11 +28,11 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE.siteUrl),
   title: {
     default:
-      "Palmwave • Jhonanthan Phillips — Digital Studio, Kitesurf & Preá / Jericoacoara Hub",
+      "Palmwave • Jhonanthan Phillips - Digital Studio, Kitesurf & Preá / Jericoacoara Hub",
     template: "%s | Palmwave • Jhonanthan Phillips",
   },
   description:
-    "Jhonanthan Phillips & Palmwave — Full-stack web development, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara (Ceará, Brazil) for global clients and travelers.",
+    "Jhonanthan Phillips & Palmwave: Full-stack web development, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara (Ceará, Brazil) for global clients and travelers.",
   keywords: [
     "Palmwave",
     "Jhonanthan Phillips",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     type: "website",
     url: SITE.siteUrl,
     siteName: "Palmwave • Jhonanthan Phillips",
-    title: "Palmwave • Jhonanthan Phillips — Connecting People, Business & Experiences",
+    title: "Palmwave • Jhonanthan Phillips · Connecting People, Business & Experiences",
     description:
       "Full-stack tech, AI & brand strategy (Palmwave) + safety-first kitesurfing, travel & local guidance in Preá and Jericoacoara, Ceará, Brazil.",
     locale: "en_US",
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Palmwave • Jhonanthan Phillips",
     description:
-      "Connecting People, Business & Experiences — From Preá & Jericoacoara to the World.",
+      "Connecting People, Business & Experiences · From Preá & Jericoacoara to the World.",
     images: ["/brand/og-cover.jpg"],
   },
   robots: {

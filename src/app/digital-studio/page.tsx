@@ -50,7 +50,7 @@ export default function DigitalStudio() {
               Selected Preá Case • Brand & Social Positioning
             </span>
             <h3 className="mt-1.5 font-display text-lg font-semibold text-deep">
-              Kite4Friends — Preá Kitesurfing Community & School
+              Kite4Friends · Preá Kitesurfing Community & School
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-graphite/75">
               End-to-end digital foundation: brand manual, tone of voice, Instagram positioning, and weekly Reels storytelling highlighting methodology, Duotone gear, instructors, and the Preá wind lifestyle.

@@ -18,7 +18,7 @@ import {
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { SITE, waLink } from "@/lib/config";
-import MediaSlot from "./MediaSlot";
+import MediaSlot, { type MediaAsset } from "./MediaSlot";
 import {
   CoastalWindLines,
   Magnetic,
@@ -82,7 +82,7 @@ const Eyebrow = ({
 export function Hero({
   mediaMap = {},
 }: {
-  mediaMap?: Record<string, boolean>;
+  mediaMap?: Record<string, MediaAsset | null>;
 }) {
   const { t } = useI18n();
   return (
@@ -179,10 +179,11 @@ export function Hero({
               <MediaSlot
                 slot="MEDIA-HERO-01"
                 ratio="aspect-[4/5]"
-                label="4:5 / 16:9 · min 2400px"
-                hasFile={Boolean(mediaMap["MEDIA-HERO-01"])}
+                label="4:5 Video · MP4 / WebM"
+                defaultExt="mp4"
+                media={mediaMap["MEDIA-HERO-01"] ?? null}
                 priority
-                alt="Jhonanthan Phillips — Palmwave Preá & Jericoacoara"
+                alt="Jhonanthan Phillips · Palmwave Preá & Jericoacoara"
                 width={1200}
                 height={1500}
               />
@@ -560,7 +561,7 @@ export function Network() {
 export function Gallery({
   mediaMap = {},
 }: {
-  mediaMap?: Record<string, boolean>;
+  mediaMap?: Record<string, MediaAsset | null>;
 }) {
   const { t } = useI18n();
   const slots = [
@@ -611,8 +612,8 @@ export function Gallery({
                 <MediaSlot
                   slot={s.id}
                   ratio={s.r}
-                  label={`${s.l} · min 1600px`}
-                  hasFile={Boolean(mediaMap[s.id])}
+                  label={`${s.l} · JPG / WebP / MP4`}
+                  media={mediaMap[s.id] ?? null}
                   alt={t.ui.captions?.[i] || s.id}
                   width={s.w}
                   height={s.h}
@@ -735,7 +736,7 @@ export function ContactFooter() {
   };
 
   const mailHref = `mailto:${SITE.email}?subject=${encodeURIComponent(
-    `${t.contact.topics[topic]}${name.trim() ? ` — ${name.trim()}` : ""}`
+    `${t.contact.topics[topic]}${name.trim() ? ` - ${name.trim()}` : ""}`
   )}&body=${encodeURIComponent(buildBriefing())}`;
 
   return (

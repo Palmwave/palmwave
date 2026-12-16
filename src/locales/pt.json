@@ -9,7 +9,7 @@
   "hero": {
     "badge": "PREÁ, CEARÁ • ALCANCE GLOBAL",
     "title": "Conectando Pessoas, Negócios e Experiências.",
-    "subtitle": "Sou Jhonanthan Phillips — desenvolvedor web full-stack, estrategista, instrutor de kitesurf e fundador da Palmwave. O que nasceu como uma operação digital evoluiu para um ecossistema movido por boa energia, conexões reais e execução.",
+    "subtitle": "Sou Jhonanthan Phillips, desenvolvedor web full-stack, estrategista, instrutor de kitesurf e fundador da Palmwave. O que nasceu como uma operação digital evoluiu para um ecossistema movido por boa energia, conexões reais e execução.",
     "ctaPrimary": "Iniciar Conversa",
     "ctaSecondary": "Conhecer o Ecossistema",
     "musicLabel": "Preá Vibes • Ouvir"
@@ -17,7 +17,7 @@
   "identity": {
     "eyebrow": "A IDENTIDADE",
     "title": "A Palmwave e Eu Caminhamos de Mãos Dadas.",
-    "p1": "Criei a Palmwave primeiramente para atuar no digital — minha base como desenvolvedor web full-stack, automação e estratégia. Com o tempo, minha identidade pessoal e a da empresa se fundiram naturalmente.",
+    "p1": "Criei a Palmwave primeiramente para atuar no digital, minha base como desenvolvedor web full-stack, automação e estratégia. Com o tempo, minha identidade pessoal e a da empresa se fundiram naturalmente.",
     "p2": "O crescimento de um negócio, uma viagem ou um projeto depende diretamente da energia depositada ali. Hoje, a Palmwave vai muito além de construir sites: ela une tecnologia, leitura cultural, kitesurf e conexões seguras do Preá para o mundo.",
     "quote": "Boa energia constrói negócios mais sólidos, experiências mais seguras e parcerias duradouras."
   },
@@ -41,7 +41,7 @@
         "num": "03",
         "title": "Preá Hub, Terrenos & Segurança Local",
         "tag": "Confiança Local",
-        "desc": "A ponte entre culturas na meca do kitesurf — curadoria de terrenos, hospitalidade e orientação segura para quem visita ou investe no Brasil."
+        "desc": "A ponte entre culturas na meca do kitesurf, com curadoria de terrenos, hospitalidade e orientação segura para quem visita ou investe no Brasil."
       },
       {
         "num": "04",
@@ -104,7 +104,7 @@
   },
   "footer": {
     "copyright": "© 2026 Palmwave • Jhonanthan Phillips. Todos os direitos reservados.",
-    "tagline": "Construído com intenção no Preá, Ceará — conectado ao mundo."
+    "tagline": "Construído com intenção no Preá, Ceará · conectado ao mundo."
   },
   "ui": {
     "soon": "Em breve",
@@ -177,10 +177,10 @@
       {
         "select1Label": "Seu momento no Kitesurf",
         "select1": [
-          "Iniciante — Quero aprender do zero com segurança",
-          "Intermediário — Evolução e leitura de vento",
-          "Avançado — Downwinds & Kite Trips",
-          "Não pratico kite — Quero viver o melhor do Preá e Jericoacoara"
+          "Iniciante - Quero aprender do zero com segurança",
+          "Intermediário - Evolução e leitura de vento",
+          "Avançado - Downwinds & Kite Trips",
+          "Não pratico kite - Quero viver o melhor do Preá e Jericoacoara"
         ],
         "select2Label": "No que precisa de suporte no Preá & Região de Jericoacoara?",
         "select2": [
@@ -256,7 +256,7 @@
       },
       {
         "q": "Como funcionam as aulas de kitesurf, downwinds e o suporte de viagem no Preá e Jericoacoara?",
-        "a": "Oferecemos instrução de kitesurf com foco total em segurança na água, leitura de vento e maré, downwinds guiados e curadoria completa de viagem na região do Preá e Parque Nacional de Jericoacoara — incluindo indicações verificadas de transfer 4x4, hospedagem e vivência local."
+        "a": "Oferecemos instrução de kitesurf com foco total em segurança na água, leitura de vento e maré, downwinds guiados e curadoria completa de viagem na região do Preá e Parque Nacional de Jericoacoara, incluindo indicações verificadas de transfer 4x4, hospedagem e vivência local."
       },
       {
         "q": "Visitantes e investidores encontram suporte local seguro para terrenos e negócios no Preá?",

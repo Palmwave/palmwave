@@ -23,7 +23,7 @@ export default function FutureShell({
   return (
     <main className="min-h-screen bg-white text-graphite">
       <div className="bg-deep px-6 py-2.5 text-center font-display text-xs font-medium text-white">
-        <span className="text-palm">PHASE 2 PREVIEW</span> — Unlinked from public V1 navigation. Dashed boxes are Visual Media Blueprints.
+        <span className="text-palm">PHASE 2 PREVIEW</span> · Unlinked from public V1 navigation. Dashed boxes are Visual Media Blueprints.
       </div>
       <div className="mx-auto max-w-6xl px-6 py-14">
         <Link

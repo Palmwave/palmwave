@@ -1,4 +1,4 @@
-# Palmwave • Jhonanthan Phillips — Global Portfolio & Ecosystem Hub
+# Palmwave • Jhonanthan Phillips · Global Portfolio & Ecosystem Hub
 
 Website oficial e hub global de **Jhonanthan Phillips & Palmwave** (Next.js 16 App Router + React 19 + TypeScript + Tailwind CSS + i18n em 7 idiomas: `EN`, `PT`, `DE`, `FR`, `ES`, `IT`, `NL`).
 

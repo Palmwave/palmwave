@@ -77,7 +77,7 @@ export default function Navbar() {
         <a
           href="#top"
           className="group flex items-center gap-3.5 py-2"
-          aria-label="Palmwave — Jhonanthan Phillips"
+          aria-label="Palmwave · Jhonanthan Phillips"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img

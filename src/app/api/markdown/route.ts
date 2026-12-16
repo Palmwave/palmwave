@@ -6,10 +6,10 @@ import { SITE } from "@/lib/config";
 const PAGE_MAP: Record<string, () => string> = {
   "/about": () => `# About Palmwave & Jhonanthan Phillips
 
-> Connecting People, Business & Experiences — From Preá & Jericoacoara (Ceará, Brazil) to the World.
+> Connecting People, Business & Experiences · From Preá & Jericoacoara (Ceará, Brazil) to the World.
 
 - **Organization:** ${SITE.brandName}
-- **Founder:** ${SITE.founderName} (Universidade Federal do Ceará — UFC)
+- **Founder:** ${SITE.founderName} (Universidade Federal do Ceará - UFC)
 - **Location:** ${SITE.locationLabel}
 - **Official Website:** ${SITE.siteUrl}
 - **LinkedIn (Company):** ${SITE.linkedinCompany}
@@ -26,11 +26,11 @@ const PAGE_MAP: Record<string, () => string> = {
 - **Instagram (Personal):** [${SITE.instagramPersonalHandle}](${SITE.instagramPersonal})
 - **Location:** ${SITE.locationLabel}
 `,
-  "/privacy": () => `# Privacy Policy — Palmwave
+  "/privacy": () => `# Privacy Policy - Palmwave
 
 Palmwave (${SITE.siteUrl}) does not use invasive third-party advertising trackers or cross-site cookies. Only a local language preference (\`lang\`) is stored in \`localStorage\`. Contact inquiries are voluntarily sent by the visitor via WhatsApp or email to ${SITE.email}.
 `,
-  "/terms": () => `# Terms of Use — Palmwave
+  "/terms": () => `# Terms of Use - Palmwave
 
 Content published on ${SITE.siteUrl} is owned by ${SITE.brandName} / ${SITE.founderName} (${SITE.locationLabel}). Service scopes and pricing are agreed upon separately in writing. Contact: ${SITE.email}.
 `,

@@ -6,7 +6,7 @@ import { SITE } from "@/lib/config";
 export const metadata: Metadata = {
   title: "About Palmwave & Jhonanthan Phillips",
   description:
-    "About Palmwave and founder Jhonanthan Phillips — full-stack web engineering, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara, Brazil.",
+    "About Palmwave and founder Jhonanthan Phillips: full-stack web engineering, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara, Brazil.",
   alternates: { canonical: "/about" },
 };
 
@@ -14,7 +14,7 @@ export default function AboutPage() {
   return (
     <InfoPageShell
       eyebrow="About Palmwave"
-      title="Connecting People, Business & Experiences — From Preá to the World."
+      title="Connecting People, Business & Experiences · From Preá to the World."
       intro="Palmwave is a creative digital studio, full-stack web & AI consultancy, and coastal ecosystem hub founded by Jhonanthan Phillips in Praia do Preá (Cruz, Ceará, Brazil), adjacent to Jericoacoara National Park."
     >
       <section className="space-y-3">

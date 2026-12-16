@@ -9,7 +9,7 @@
   "hero": {
     "badge": "PREÁ, BRAZILIË • WERELDWIJD BEREIK",
     "title": "Mensen, Business & Ervaringen Verbinden.",
-    "subtitle": "Ik ben Jhonanthan Phillips — full-stack webdeveloper, strateeg, kitesurf-instructeur en oprichter van Palmwave. Wat begon als een digitale studio groeide uit tot een ecosysteem gebouwd op goede energie, menselijke connectie en daadkracht.",
+    "subtitle": "Ik ben Jhonanthan Phillips, full-stack webdeveloper, strateeg, kitesurf-instructeur en oprichter van Palmwave. Wat begon als een digitale studio groeide uit tot een ecosysteem gebouwd op goede energie, menselijke connectie en daadkracht.",
     "ctaPrimary": "Start een Gesprek",
     "ctaSecondary": "Ontdek het Ecosysteem",
     "musicLabel": "Preá Vibes • Luister"
@@ -41,7 +41,7 @@
         "num": "03",
         "title": "Preá Hub, Grond & Veilige Begeleiding",
         "tag": "Lokaal Vertrouwen",
-        "desc": "De brug tussen culturen in het kitesurf-mekka van Brazilië — grondkansen, hospitality en betrouwbare lokale begeleiding."
+        "desc": "De brug tussen culturen in het kitesurf-mekka van Brazilië: grondkansen, hospitality en betrouwbare lokale begeleiding."
       },
       {
         "num": "04",
@@ -81,7 +81,7 @@
   "network": {
     "eyebrow": "BOUW MEE",
     "title": "Op Zoek naar Bouwers, Strategen & Verbinders",
-    "desc": "Grote projecten ontstaan wanneer de juiste mensen elkaar ontmoeten. Bouw je digitale producten, beheers je strategie of verbind je kansen — laten we praten.",
+    "desc": "Grote projecten ontstaan wanneer de juiste mensen elkaar ontmoeten. Bouw je digitale producten, beheers je strategie of verbind je kansen, laten we praten.",
     "cta": "Sluit je aan bij het Netwerk"
   },
   "gallery": {
@@ -104,7 +104,7 @@
   },
   "footer": {
     "copyright": "© 2026 Palmwave • Jhonanthan Phillips. Alle rechten voorbehouden.",
-    "tagline": "Met intentie gebouwd in Preá, Ceará — wereldwijd verbonden."
+    "tagline": "Met intentie gebouwd in Preá, Ceará · wereldwijd verbonden."
   },
   "ui": {
     "soon": "Binnenkort",
@@ -177,10 +177,10 @@
       {
         "select1Label": "Jouw kitesurf-niveau",
         "select1": [
-          "Beginner — Veilig vanaf nul leren",
-          "Gemiddeld — Progressie & wind lezen",
-          "Gevorderd — Downwinders & Kite Trips",
-          "Geen kite — Authentieke reis naar Preá & Jericoacoara"
+          "Beginner - Veilig vanaf nul leren",
+          "Gemiddeld - Progressie & wind lezen",
+          "Gevorderd - Downwinders & Kite Trips",
+          "Geen kite - Authentieke reis naar Preá & Jericoacoara"
         ],
         "select2Label": "Welke begeleiding zoek je in Preá & regio Jericoacoara?",
         "select2": [
@@ -256,7 +256,7 @@
       },
       {
         "q": "Hoe werken kitesurflessen, downwinders en reisbegeleiding in Preá en Jericoacoara?",
-        "a": "Jhonanthan biedt veiligheidsgerichte kitesurfcoaching, windanalyse, begeleide downwinders en betrouwbare lokale logistiek in Preá en de regio Jericoacoara — inclusief gescreende 4x4-transfers en verblijven."
+        "a": "Jhonanthan biedt veiligheidsgerichte kitesurfcoaching, windanalyse, begeleide downwinders en betrouwbare lokale logistiek in Preá en de regio Jericoacoara, inclusief gescreende 4x4-transfers en verblijven."
       },
       {
         "q": "Kunnen internationale bezoekers en investeerders veilige lokale begeleiding krijgen voor grond en business in Preá?",

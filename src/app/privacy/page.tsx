@@ -5,7 +5,7 @@ import { SITE } from "@/lib/config";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Privacy Policy for palmwave.com.br — minimal data collection, zero invasive tracking cookies, and LGPD/GDPR transparency.",
+    "Privacy Policy for palmwave.com.br: minimal data collection, zero invasive tracking cookies, and LGPD/GDPR transparency.",
   alternates: { canonical: "/privacy" },
 };
 

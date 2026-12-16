@@ -9,7 +9,7 @@
   "hero": {
     "badge": "PREÁ, BRASIL • ALCANCE GLOBAL",
     "title": "Conectando Personas, Negocios y Experiencias.",
-    "subtitle": "Soy Jhonanthan Phillips — desarrollador web full-stack, estratega, instructor de kitesurf y fundador de Palmwave. Lo que empezó como un estudio digital evolucionó hacia un ecosistema impulsado por buena energía, conexión humana y ejecución.",
+    "subtitle": "Soy Jhonanthan Phillips, desarrollador web full-stack, estratega, instructor de kitesurf y fundador de Palmwave. Lo que empezó como un estudio digital evolucionó hacia un ecosistema impulsado por buena energía, conexión humana y ejecución.",
     "ctaPrimary": "Iniciar Conversación",
     "ctaSecondary": "Explorar el Ecosistema",
     "musicLabel": "Preá Vibes • Escuchar"
@@ -41,7 +41,7 @@
         "num": "03",
         "title": "Preá Hub, Terrenos y Guía Segura",
         "tag": "Confianza Local",
-        "desc": "Puente cultural en la meca del kitesurf — oportunidades de terrenos, hospitalidad y acompañamiento seguro en Brasil."
+        "desc": "Puente cultural en la meca del kitesurf: oportunidades de terrenos, hospitalidad y acompañamiento seguro en Brasil."
       },
       {
         "num": "04",
@@ -81,7 +81,7 @@
   "network": {
     "eyebrow": "CONSTRUYE CON NOSOTROS",
     "title": "Buscando Creadores, Estrategas y Conectores",
-    "desc": "Los grandes proyectos nacen cuando se juntan las personas indicadas. Si construyes en digital, dominas la estrategia o conectas oportunidades — hablemos.",
+    "desc": "Los grandes proyectos nacen cuando se juntan las personas indicadas. Si construyes en digital, dominas la estrategia o conectas oportunidades, hablemos.",
     "cta": "Unirse a la Red"
   },
   "gallery": {
@@ -104,7 +104,7 @@
   },
   "footer": {
     "copyright": "© 2026 Palmwave • Jhonanthan Phillips. Todos los derechos reservados.",
-    "tagline": "Creado con intención en Preá, Ceará — conectado con el mundo."
+    "tagline": "Creado con intención en Preá, Ceará · conectado con el mundo."
   },
   "ui": {
     "soon": "Pronto",
@@ -177,10 +177,10 @@
       {
         "select1Label": "Tu nivel de Kitesurf",
         "select1": [
-          "Principiante — Aprender desde cero con seguridad",
-          "Intermedio — Progresión y lectura de viento",
-          "Avanzado — Downwinds y Kite Trips",
-          "Sin kite — Vivir una experiencia auténtica en Preá y Jericoacoara"
+          "Principiante - Aprender desde cero con seguridad",
+          "Intermedio - Progresión y lectura de viento",
+          "Avanzado - Downwinds y Kite Trips",
+          "Sin kite - Vivir una experiencia auténtica en Preá y Jericoacoara"
         ],
         "select2Label": "¿Qué apoyo necesitas en Preá y la región de Jericoacoara?",
         "select2": [

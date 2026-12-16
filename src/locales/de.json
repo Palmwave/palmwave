@@ -9,7 +9,7 @@
   "hero": {
     "badge": "PREÁ, BRASILIEN • WELTWEIT VERNETZT",
     "title": "Menschen, Business & Erlebnisse verbinden.",
-    "subtitle": "Ich bin Jhonanthan Phillips — Full-Stack-Webentwickler, Stratege, Kitesurf-Lehrer und Gründer von Palmwave. Was als digitales Studio begann, ist heute ein Ökosystem aus guter Energie, echten Verbindungen und klarer Umsetzung.",
+    "subtitle": "Ich bin Jhonanthan Phillips, Full-Stack-Webentwickler, Stratege, Kitesurf-Lehrer und Gründer von Palmwave. Was als digitales Studio begann, ist heute ein Ökosystem aus guter Energie, echten Verbindungen und klarer Umsetzung.",
     "ctaPrimary": "Gespräch starten",
     "ctaSecondary": "Ökosystem entdecken",
     "musicLabel": "Preá Vibes • Anhören"
@@ -18,7 +18,7 @@
     "eyebrow": "DIE IDENTITÄT",
     "title": "Palmwave und ich gehen Hand in Hand.",
     "p1": "Ich habe Palmwave ursprünglich für meine Arbeit als Full-Stack-Webentwickler gegründet. Mit der Zeit sind meine persönliche Identität und die Marke zu einer Einheit verschmolzen.",
-    "p2": "Unternehmenswachstum und unvergessliche Reisen hängen direkt von der Energie ab, die man investiert. Heute verbindet Palmwave Technologie, kulturelles Verständnis, Kitesurfen und sichere Netzwerke — von Preá in die ganze Welt.",
+    "p2": "Unternehmenswachstum und unvergessliche Reisen hängen direkt von der Energie ab, die man investiert. Heute verbindet Palmwave Technologie, kulturelles Verständnis, Kitesurfen und sichere Netzwerke, von Preá in die ganze Welt.",
     "quote": "Gute Energie schafft stärkere Unternehmen, sicherere Abenteuer und nachhaltige Partnerschaften."
   },
   "pillars": {
@@ -41,7 +41,7 @@
         "num": "03",
         "title": "Preá Hub, Grundstücke & Sicherheit vor Ort",
         "tag": "Lokales Vertrauen",
-        "desc": "Brückenbauer im Kitesurf-Mekka Brasiliens — geprüfte Grundstücksmöglichkeiten, Hospitality und sichere Begleitung für internationale Gäste."
+        "desc": "Brückenbauer im Kitesurf-Mekka Brasiliens: geprüfte Grundstücksmöglichkeiten, Hospitality und sichere Begleitung für internationale Gäste."
       },
       {
         "num": "04",
@@ -81,7 +81,7 @@
   "network": {
     "eyebrow": "GEMEINSAM BAUEN",
     "title": "Für Macher, Strategen & Netzwerker",
-    "desc": "Große Projekte entstehen, wenn die richtigen Menschen zusammenkommen. Wenn du digital baust, Strategie verstehst oder Menschen verbindest — lass uns sprechen.",
+    "desc": "Große Projekte entstehen, wenn die richtigen Menschen zusammenkommen. Wenn du digital baust, Strategie verstehst oder Menschen verbindest, lass uns sprechen.",
     "cta": "Teil des Netzwerks werden"
   },
   "gallery": {
@@ -104,7 +104,7 @@
   },
   "footer": {
     "copyright": "© 2026 Palmwave • Jhonanthan Phillips. Alle Rechte vorbehalten.",
-    "tagline": "Mit Klarheit aufgebaut in Preá, Ceará — weltweit verbunden."
+    "tagline": "Mit Klarheit aufgebaut in Preá, Ceará · weltweit verbunden."
   },
   "ui": {
     "soon": "Bald",
@@ -177,10 +177,10 @@
       {
         "select1Label": "Dein Kitesurf-Level",
         "select1": [
-          "Einsteiger — Sicher von Grund auf lernen",
-          "Fortgeschritten — Technik & Windlesen",
-          "Erfahren — Downwinder & Kite Trips",
-          "Kein Kite — Authentische Reise nach Preá & Jericoacoara"
+          "Einsteiger - Sicher von Grund auf lernen",
+          "Fortgeschritten - Technik & Windlesen",
+          "Erfahren - Downwinder & Kite Trips",
+          "Kein Kite - Authentische Reise nach Preá & Jericoacoara"
         ],
         "select2Label": "Welche Unterstützung wünschst du in Preá & Jericoacoara?",
         "select2": [
@@ -256,7 +256,7 @@
       },
       {
         "q": "Wie funktionieren Kitesurf-Unterricht, Downwinder und Reisebegleitung in Preá und Jericoacoara?",
-        "a": "Jhonanthan bietet sicherheitsorientiertes Kitesurf-Coaching, Wind- und Gezeitenanalyse, begleitete Downwinder sowie verlässliche Vor-Ort-Logistik in Preá und der Region Jericoacoara — inklusive geprüfter 4x4-Transfers und Unterkünfte."
+        "a": "Jhonanthan bietet sicherheitsorientiertes Kitesurf-Coaching, Wind- und Gezeitenanalyse, begleitete Downwinder sowie verlässliche Vor-Ort-Logistik in Preá und der Region Jericoacoara, inklusive geprüfter 4x4-Transfers und Unterkünfte."
       },
       {
         "q": "Gibt es verlässliche Begleitung vor Ort für Grundstücke und Investments in Preá?",

@@ -6,7 +6,7 @@ import { SITE, waLink } from "@/lib/config";
 export const metadata: Metadata = {
   title: "Contact",
   description:
-    "Official contact channels for Palmwave and Jhonanthan Phillips — email, WhatsApp, LinkedIn, and Preá / Jericoacoara base.",
+    "Official contact channels for Palmwave and Jhonanthan Phillips: email, WhatsApp, LinkedIn, and Preá / Jericoacoara base.",
   alternates: { canonical: "/contact" },
 };
 
@@ -51,7 +51,7 @@ export default function ContactPage() {
           className="rounded-2xl border border-deep/10 bg-mist p-6 transition hover:border-palm"
         >
           <p className="font-display text-xs font-semibold uppercase tracking-wider text-deep/60">
-            LinkedIn — Company
+            LinkedIn · Company
           </p>
           <p className="mt-1 font-display text-base font-semibold text-deep">
             Palmwave (/company/palmwaveon)
@@ -65,7 +65,7 @@ export default function ContactPage() {
           className="rounded-2xl border border-deep/10 bg-mist p-6 transition hover:border-palm"
         >
           <p className="font-display text-xs font-semibold uppercase tracking-wider text-deep/60">
-            LinkedIn — Founder
+            LinkedIn · Founder
           </p>
           <p className="mt-1 font-display text-base font-semibold text-deep">
             {SITE.linkedinHandle}

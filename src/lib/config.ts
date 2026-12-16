@@ -4,7 +4,7 @@ export const SITE = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://palmwave.com.br",
   brandName: "Palmwave",
   founderName: "Jhonanthan Phillips",
-  locationLabel: "Preá, Cruz — Ceará, Brasil",
+  locationLabel: "Preá, Cruz · Ceará, Brasil",
   geo: {
     latitude: -2.8125,
     longitude: -40.4158,

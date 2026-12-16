@@ -9,7 +9,7 @@
   "hero": {
     "badge": "PREÁ, BRAZIL • GLOBAL REACH",
     "title": "Connecting People, Business & Experiences.",
-    "subtitle": "I'm Jhonanthan Phillips — full-stack developer, strategist, kitesurfing instructor, and founder of Palmwave. What started as a digital studio evolved into an ecosystem built on good energy, human connection, and real execution.",
+    "subtitle": "I'm Jhonanthan Phillips, full-stack developer, strategist, kitesurfing instructor, and founder of Palmwave. What started as a digital studio evolved into an ecosystem built on good energy, human connection, and real execution.",
     "ctaPrimary": "Start a Conversation",
     "ctaSecondary": "Explore the Ecosystem",
     "musicLabel": "Preá Vibes • Listen"
@@ -17,7 +17,7 @@
   "identity": {
     "eyebrow": "THE IDENTITY",
     "title": "Palmwave & I Walk Hand in Hand.",
-    "p1": "I founded Palmwave first as my digital home — rooted in full-stack web development, automation, and strategic positioning. Over time, my personal journey and the brand merged into one.",
+    "p1": "I founded Palmwave first as my digital home, rooted in full-stack web development, automation, and strategic positioning. Over time, my personal journey and the brand merged into one.",
     "p2": "Business growth, travel, and great projects depend directly on the energy and intention invested in them. Today, Palmwave goes far beyond building websites: it bridges technology, local cultural fluency, kitesurfing, and trusted global connections.",
     "quote": "Good energy builds better businesses, safer adventures, and lasting partnerships."
   },
@@ -41,7 +41,7 @@
         "num": "03",
         "title": "Preá Hub, Land & Safe Navigation",
         "tag": "Local Trust",
-        "desc": "Bridging cultures in Brazil's kitesurfing mecca — curating land opportunities, hospitality, and trusted local guidance so visitors and investors feel safe."
+        "desc": "Bridging cultures in Brazil's kitesurfing mecca, curating land opportunities, hospitality, and trusted local guidance so visitors and investors feel safe."
       },
       {
         "num": "04",
@@ -81,7 +81,7 @@
   "network": {
     "eyebrow": "BUILD WITH US",
     "title": "Looking for Builders, Strategists & Connectors",
-    "desc": "Great ventures happen when the right people meet. Whether you build digital products, master strategy, or connect opportunities on the ground — let's collaborate.",
+    "desc": "Great ventures happen when the right people meet. Whether you build digital products, master strategy, or connect opportunities on the ground, let's collaborate.",
     "cta": "Join the Network"
   },
   "gallery": {
@@ -104,7 +104,7 @@
   },
   "footer": {
     "copyright": "© 2026 Palmwave • Jhonanthan Phillips. All rights reserved.",
-    "tagline": "Built with intention in Preá, Ceará — connected worldwide."
+    "tagline": "Built with intention in Preá, Ceará · connected worldwide."
   },
   "ui": {
     "soon": "Soon",
@@ -177,10 +177,10 @@
       {
         "select1Label": "Kitesurfing level",
         "select1": [
-          "Beginner — I want to learn safely",
-          "Intermediate — Progression & wind reading",
-          "Advanced — Downwinders & International Kite Trips",
-          "No kite — Looking for an authentic Preá & Jericoacoara trip"
+          "Beginner - I want to learn safely",
+          "Intermediate - Progression & wind reading",
+          "Advanced - Downwinders & International Kite Trips",
+          "No kite - Looking for an authentic Preá & Jericoacoara trip"
         ],
         "select2Label": "What support do you need in Preá & Jericoacoara?",
         "select2": [
@@ -256,11 +256,11 @@
       },
       {
         "q": "How do kitesurfing lessons, downwinders, and travel support work in Preá and Jericoacoara?",
-        "a": "In short, Jhonanthan Phillips provides safety-first kitesurfing instruction, wind and tide reading, guided downwinders, and tailored local logistics across Preá (Cruz, Ceará) and the Jericoacoara National Park region — connecting travelers with trusted 4x4 transfers, vetted accommodations, and authentic local experiences."
+        "a": "In short, Jhonanthan Phillips provides safety-first kitesurfing instruction, wind and tide reading, guided downwinders, and tailored local logistics across Preá (Cruz, Ceará) and the Jericoacoara National Park region, connecting travelers with trusted 4x4 transfers, vetted accommodations, and authentic local experiences."
       },
       {
         "q": "Can international visitors and investors get trusted local guidance for land and business in Preá?",
-        "a": "Yes. Operating natively in Preá with fluent English and Portuguese, Jhonanthan bridges cultural and operational dynamics on the ground — helping visitors, remote founders, and investors navigate land opportunities, local partnerships, and hospitality operations safely."
+        "a": "Yes. Operating natively in Preá with fluent English and Portuguese, Jhonanthan bridges cultural and operational dynamics on the ground, helping visitors, remote founders, and investors navigate land opportunities, local partnerships, and hospitality operations safely."
       },
       {
         "q": "Which regions and languages do Palmwave and Jhonanthan Phillips serve?",

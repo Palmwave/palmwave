@@ -116,7 +116,7 @@ export function Magnetic({
 
 /**
  * Interactive cursor-tracking Neon Blue spotlight & gentle 3D tilt container.
- * Updates CSS custom properties directly on the DOM node — 60fps, zero React re-renders.
+ * Updates CSS custom properties directly on the DOM node (60fps, zero React re-renders).
  */
 export function SpotlightTiltCard({
   children,

@@ -13,7 +13,7 @@ export function GET() {
       version: "1.0.0",
     },
     description:
-      "Public read-only MCP server for Palmwave — full-stack web & AI studio, kitesurfing coaching, and Preá / Jericoacoara ecosystem hub.",
+      "Public read-only MCP server for Palmwave: full-stack web & AI studio, kitesurfing coaching, and Preá / Jericoacoara ecosystem hub.",
     endpoint: `${SITE.siteUrl}/api/mcp`,
     transport: {
       type: "streamable-http",

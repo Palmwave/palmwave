@@ -1,4 +1,4 @@
-# Palmwave & Jhonanthan Phillips — Complete AI Reference (`llms-full.txt`)
+# Palmwave & Jhonanthan Phillips · Complete AI Reference (`llms-full.txt`)
 
 Last updated: 2026-12-16
 Canonical URL: https://palmwave.com.br

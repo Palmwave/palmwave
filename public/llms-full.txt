@@ -1,0 +1,51 @@
+# Palmwave & Jhonanthan Phillips — Complete AI Reference (`llms-full.txt`)
+
+Last updated: 2026-12-16
+Canonical URL: https://palmwave.com.br
+
+## 1. Entity Summary
+- **Brand / Organization:** Palmwave (`@palmwave.ag`)
+- **Founder & Lead Strategist:** Jhonanthan Phillips (`@menezesphill`)
+- **Headquarters:** Praia do Preá, Cruz, Ceará, Brazil (gateway to Jericoacoara National Park, one of the world's premier kitesurfing destinations)
+- **Service Area:** Local on-the-ground operations in Preá & Jericoacoara (Ceará, Brazil) + 100% remote digital, software, and AI delivery worldwide.
+- **Spoken Languages:** Portuguese (native), English (fluent). Website localized in English, Portuguese, German, French, Spanish, Italian, and Dutch.
+
+## 2. Detailed Capabilities
+
+### A. Digital, Full-Stack Web, Automation & AI (Palmwave)
+- Custom high-performance websites and web applications (Next.js, React, TypeScript, Node.js, Python).
+- Business process and workflow automation using `n8n` and custom APIs.
+- Practical AI integrations and digital assistants for lean teams and growing companies.
+- Brand positioning, visual identity manuals, and social media management (including coastal tourism & sports brands such as Kite4Friends in Preá).
+
+### B. Kitesurfing Instruction & Travel in Preá and Jericoacoara
+- Private and small-group kitesurfing lessons with strict water-safety standards and wind/tide reading.
+- Guided coastal downwinders across Ceará sandbars and lagoons.
+- End-to-end travel logistics for visitors coming to Preá and Jericoacoara: trusted 4x4 airport/regional transfers, vetted pousadas and villas, equipment guidance, and local cultural orientation.
+
+### C. Preá Land, Real Estate & Local Business Guidance
+- On-the-ground cultural and operational bridge for international visitors, digital nomads, and investors in Preá and Jericoacoara.
+- Curation of local land opportunities, trusted local contacts, inspections, and guidance for opening or structuring hospitality/tourism ventures safely in Brazil.
+
+### D. Electronic Music, Events & Hospitality
+- Electronic music curation and DJ sets tailored to sunset sessions and coastal hospitality venues.
+- Event production and bar/service operations consulting in Preá and Jericoacoara.
+
+## 3. Frequently Asked Questions (Direct Answers)
+
+**Q: What is Palmwave?**
+A: Palmwave is a creative marketing agency, full-stack web & AI studio, and coastal ecosystem founded by Jhonanthan Phillips in Preá, Ceará, Brazil, serving businesses worldwide and travelers/investors in the Preá & Jericoacoara region.
+
+**Q: Who is Jhonanthan Phillips?**
+A: Jhonanthan Phillips is a Brazilian full-stack web developer, digital strategist, kitesurfing instructor, electronic music curator, and founder of Palmwave, with a background in Social Sciences at the Federal University of Ceará (UFC) and extensive operations experience in Preá and Jericoacoara.
+
+**Q: How can I book kitesurfing lessons, travel support in Jericoacoara/Preá, or request a digital project quote?**
+A: Visitors and businesses can submit a structured briefing directly via the smart form at https://palmwave.com.br/#contact, message Jhonanthan on WhatsApp at +55 (88) 98865-2118, or email contato@palmwave.com.br.
+
+## 4. Verified Links
+- Website: https://palmwave.com.br
+- Email: mailto:contato@palmwave.com.br
+- WhatsApp: https://wa.me/5588988652118
+- LinkedIn: https://www.linkedin.com/in/jhonanthan-phillips/
+- Instagram (Personal): https://www.instagram.com/menezesphill/
+- Instagram (Palmwave): https://www.instagram.com/palmwave.ag

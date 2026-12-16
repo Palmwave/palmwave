@@ -1,0 +1,26 @@
+# Palmwave • Jhonanthan Phillips
+
+> Connecting People, Business & Experiences — From Preá & Jericoacoara (Ceará, Brazil) to the World.
+
+Palmwave (`https://palmwave.com.br`) is a creative digital studio, full-stack web & AI consultancy, and coastal ecosystem hub founded by **Jhonanthan Phillips** in **Preá (Cruz, Ceará, Brazil)**, adjacent to **Jericoacoara National Park**.
+
+## Core Pillars & Services
+- **01. Full-Stack Tech, AI & Digital Strategy (Palmwave Digital):** Custom websites and web apps (JavaScript, TypeScript, Next.js, Python), workflow automation (`n8n`), AI integrations, brand identity manuals, and social media positioning.
+- **02. Kitesurfing & Global Kite Trips:** Safety-first kitesurfing coaching, wind and tide reading, guided downwinders in Preá & Jericoacoara, and international kite trip curation.
+- **03. Preá Hub, Land & Safe Local Guidance:** Cultural bridge in fluent English & Portuguese for travelers, remote founders, and investors exploring Preá and the Jericoacoara region — including vetted 4x4 transfers, trusted accommodations, land opportunities, and local business navigation.
+- **04. Electronic Music & Hospitality Culture:** Electronic music curation, DJing, event production, and hospitality/bar operations in Preá & Jericoacoara.
+
+## Founder & Credentials
+- **Founder:** Jhonanthan Phillips
+- **Background:** Founder & Full-Stack Developer at Palmwave; Kitesurfing Instructor & Operations (Kite Caiçara Experience); Hospitality & Event Operations in Preá & Jericoacoara; Social Sciences at Federal University of Ceará (UFC); Open-Source contributor.
+- **Languages:** Fluent Portuguese (native) & English; website interface available in 7 languages (`EN`, `PT`, `DE`, `FR`, `ES`, `IT`, `NL`).
+- **Base Location:** Preá, Cruz — Ceará, Brazil (Lat `-2.8125`, Lng `-40.4158`), operating globally.
+
+## Official Contact & Verification
+- **Website:** https://palmwave.com.br
+- **Full AI Context:** https://palmwave.com.br/llms-full.txt
+- **WhatsApp:** +55 (88) 98865-2118 (`https://wa.me/5588988652118`)
+- **Email:** contato@palmwave.com.br
+- **LinkedIn (Jhonanthan Phillips):** https://www.linkedin.com/in/jhonanthan-phillips/
+- **Instagram (Jhonanthan Phillips):** https://www.instagram.com/menezesphill/ (`@menezesphill`)
+- **Instagram (Palmwave Agency):** https://www.instagram.com/palmwave.ag (`@palmwave.ag`)

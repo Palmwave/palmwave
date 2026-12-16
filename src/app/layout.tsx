@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Inter, Poppins } from "next/font/google";
 import { I18nProvider } from "@/lib/i18n";
+import { SITE } from "@/lib/config";
 import "./globals.css";
 
 const poppins = Poppins({
   subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: ["500", "600", "700"],
   variable: "--font-poppins",
   display: "swap",
 });
@@ -17,10 +18,77 @@ const inter = Inter({
   display: "swap",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#1B3147",
+  width: "device-width",
+  initialScale: 1,
+};
+
 export const metadata: Metadata = {
-  title: "Palmwave • Jhonanthan Phillips — Connecting People, Business & Experiences",
+  metadataBase: new URL(SITE.siteUrl),
+  title: {
+    default:
+      "Palmwave • Jhonanthan Phillips — Digital Studio, Kitesurf & Preá / Jericoacoara Hub",
+    template: "%s | Palmwave • Jhonanthan Phillips",
+  },
   description:
-    "Jhonanthan Phillips & Palmwave — Full-stack web development, digital strategy, AI & automation, kitesurfing instruction, and Preá hub. From Preá, Ceará to the world.",
+    "Jhonanthan Phillips & Palmwave — Full-stack web development, n8n automation, AI solutions, kitesurfing instruction, and trusted local guidance in Preá & Jericoacoara (Ceará, Brazil) for global clients and travelers.",
+  keywords: [
+    "Palmwave",
+    "Jhonanthan Phillips",
+    "Preá",
+    "Jericoacoara",
+    "Full-Stack Web Developer Brazil",
+    "n8n Automation",
+    "AI Solutions",
+    "Digital Strategy",
+    "Kitesurf Preá",
+    "Kitesurfing Instructor Preá",
+    "Preá Real Estate Land",
+    "Praia do Preá Ceará",
+  ],
+  authors: [{ name: SITE.founderName, url: SITE.linkedin }],
+  creator: SITE.founderName,
+  publisher: SITE.brandName,
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    url: SITE.siteUrl,
+    siteName: "Palmwave • Jhonanthan Phillips",
+    title: "Palmwave • Jhonanthan Phillips — Connecting People, Business & Experiences",
+    description:
+      "Full-stack tech, AI & brand strategy (Palmwave) + safety-first kitesurfing, travel & local guidance in Preá and Jericoacoara, Ceará, Brazil.",
+    locale: "en_US",
+    alternateLocale: ["pt_BR", "de_DE", "fr_FR", "es_ES", "it_IT", "nl_NL"],
+    images: [
+      {
+        url: "/brand/og-cover.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Palmwave • Jhonanthan Phillips",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Palmwave • Jhonanthan Phillips",
+    description:
+      "Connecting People, Business & Experiences — From Preá & Jericoacoara to the World.",
+    images: ["/brand/og-cover.jpg"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

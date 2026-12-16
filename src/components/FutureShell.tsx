@@ -31,7 +31,7 @@ export default function FutureShell({
           className="inline-flex items-center gap-3 font-display text-sm font-medium text-deep/75 transition hover:text-deep"
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/palmwave-logo.png" alt="Palmwave" className="h-8 w-auto" />
+          <img src="/brand/palmwave-logo.webp" alt="Palmwave" width={460} height={320} className="h-8 w-auto" />
           <span className="text-xs text-graphite/50">← Back to V1 Landing</span>
         </Link>
 

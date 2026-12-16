@@ -244,5 +244,28 @@
         "notesPlaceholder": "Compartilhe os detalhes da ideia, evento ou atmosfera que busca..."
       }
     ]
+  },
+  "faq": {
+    "eyebrow": "PERGUNTAS FREQUENTES",
+    "title": "Dúvidas Comuns sobre a Palmwave e a Região de Preá & Jericoacoara",
+    "updatedLabel": "Atualizado em",
+    "items": [
+      {
+        "q": "O que é a Palmwave e quais soluções digitais Jhonanthan Phillips desenvolve?",
+        "a": "A Palmwave é o estúdio digital, agência de posicionamento estratégico e ecossistema fundado por Jhonanthan Phillips no Preá (Cruz, Ceará). Desenvolvemos websites e sistemas web full-stack (JavaScript/Python/Next.js), automações de fluxos com n8n, integrações com Inteligência Artificial e gestão estratégica de marca para empresas locais e globais."
+      },
+      {
+        "q": "Como funcionam as aulas de kitesurf, downwinds e o suporte de viagem no Preá e Jericoacoara?",
+        "a": "Oferecemos instrução de kitesurf com foco total em segurança na água, leitura de vento e maré, downwinds guiados e curadoria completa de viagem na região do Preá e Parque Nacional de Jericoacoara — incluindo indicações verificadas de transfer 4x4, hospedagem e vivência local."
+      },
+      {
+        "q": "Visitantes e investidores encontram suporte local seguro para terrenos e negócios no Preá?",
+        "a": "Sim. Com vivência nativa na região, formação em Ciências Sociais (UFC) e fluência em português e inglês, Jhonanthan atua como ponte de confiança para quem deseja investir em terrenos, estruturar operações de hospitalidade ou passar temporadas no Preá com segurança."
+      },
+      {
+        "q": "Quais regiões e idiomas a Palmwave atende?",
+        "a": "Com base física no Preá (Ceará, Brasil), os projetos de tecnologia, automação e estratégia digital atendem clientes no Brasil e no exterior de forma 100% remota, com atendimento direto em Português e Inglês e plataforma em 7 idiomas."
+      }
+    ]
   }
 }

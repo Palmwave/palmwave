@@ -17,18 +17,24 @@ export default function Navbar() {
     ["#contact", t.nav.contact],
   ];
 
-  // Phase 2 routes remain non-clickable "Soon" badges in V1
   const future = [t.ui.kite, t.ui.hub, t.ui.studio, t.ui.sound];
 
   return (
     <header className="fixed inset-x-0 top-0 z-40 border-b border-deep/[0.07] bg-white/90 backdrop-blur-md">
       <div className="mx-auto flex h-20 max-w-6xl items-center justify-between px-6">
-        {/* Official Logo with clear breathing room and original proportions */}
-        <a href="#top" className="flex items-center gap-3.5 py-2" aria-label="Palmwave — Jhonanthan Phillips">
+        <a
+          href="#top"
+          className="flex items-center gap-3.5 py-2"
+          aria-label="Palmwave — Jhonanthan Phillips"
+        >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/brand/palmwave-logo.png"
+            src="/brand/palmwave-logo.webp"
             alt="Palmwave"
+            width={460}
+            height={320}
+            fetchPriority="high"
+            decoding="sync"
             className="h-9 w-auto object-contain sm:h-10"
           />
           <span className="hidden h-5 w-px bg-deep/15 sm:block" />
@@ -37,7 +43,7 @@ export default function Navbar() {
           </span>
         </a>
 
-        <nav className="hidden items-center gap-7 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-7 lg:flex">
           {links.map(([href, label]) => (
             <a
               key={href}
@@ -76,16 +82,17 @@ export default function Navbar() {
           </a>
 
           <button
+            type="button"
             className="rounded-full p-2 text-deep lg:hidden"
             onClick={() => setOpen(!open)}
             aria-label="Menu"
+            aria-expanded={open}
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
         </div>
       </div>
 
-      {/* Minimal secondary strip for upcoming ecosystem hubs (disabled in V1) */}
       <div className="hidden border-t border-deep/[0.05] bg-mist/60 lg:block">
         <div className="mx-auto flex max-w-6xl items-center justify-end gap-6 px-6 py-1.5">
           {future.map((label) => (
@@ -104,7 +111,7 @@ export default function Navbar() {
       </div>
 
       {open && (
-        <nav className="border-t border-deep/10 bg-white px-6 py-5 lg:hidden">
+        <nav aria-label="Mobile" className="border-t border-deep/10 bg-white px-6 py-5 lg:hidden">
           <ul className="space-y-3.5">
             {links.map(([href, label]) => (
               <li key={href}>
@@ -125,7 +132,9 @@ export default function Navbar() {
                     className="inline-flex items-center gap-1.5 rounded-full bg-mist px-3 py-1 text-xs text-graphite/45"
                   >
                     {label}
-                    <span className="text-[9px] font-semibold uppercase text-palm">{t.ui.soon}</span>
+                    <span className="text-[9px] font-semibold uppercase text-palm">
+                      {t.ui.soon}
+                    </span>
                   </span>
                 ))}
               </div>

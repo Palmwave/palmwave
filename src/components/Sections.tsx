@@ -64,7 +64,7 @@ const Eyebrow = ({
     <span className="h-px w-6 bg-palm" />
     <p
       className={`font-display text-[11px] font-semibold uppercase tracking-[0.24em] ${
-        dark ? "text-palm" : "text-deep/70"
+        dark ? "text-palm" : "text-deep/75"
       }`}
     >
       {children}
@@ -72,7 +72,11 @@ const Eyebrow = ({
   </div>
 );
 
-export function Hero() {
+export function Hero({
+  mediaMap = {},
+}: {
+  mediaMap?: Record<string, boolean>;
+}) {
   const { t } = useI18n();
   return (
     <section
@@ -96,7 +100,7 @@ export function Hero() {
 
           <div className="mt-6 flex gap-4">
             <span className="mt-1 hidden w-0.5 shrink-0 rounded-full bg-palm/60 sm:block" />
-            <p className="max-w-xl text-base leading-relaxed text-graphite/80 sm:text-[17px]">
+            <p className="max-w-xl text-base leading-relaxed text-graphite/85 sm:text-[17px]">
               {t.hero.subtitle}
             </p>
           </div>
@@ -118,12 +122,11 @@ export function Hero() {
             </a>
           </div>
 
-          {/* Minimal quick social links */}
-          <div className="mt-8 flex flex-wrap items-center gap-5 text-xs font-medium text-graphite/65">
+          <div className="mt-8 flex flex-wrap items-center gap-5 text-xs font-medium text-graphite/75">
             <a
               href={SITE.linkedin}
               target="_blank"
-              rel="noreferrer"
+              rel="author noreferrer"
               className="inline-flex items-center gap-1.5 transition hover:text-deep"
             >
               <LinkedinIcon className="h-3.5 w-3.5 text-palm" />
@@ -158,14 +161,22 @@ export function Hero() {
               slot="MEDIA-HERO-01"
               ratio="aspect-[4/5]"
               label="4:5 / 16:9 · min 2400px"
+              hasFile={Boolean(mediaMap["MEDIA-HERO-01"])}
+              priority
+              alt="Jhonanthan Phillips — Palmwave Preá & Jericoacoara"
+              width={1200}
+              height={1500}
               className="shadow-xl shadow-deep/10"
             />
             <div className="absolute -bottom-4 left-6 flex items-center gap-2.5 rounded-full border border-deep/10 bg-white px-4 py-2 shadow-sm">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/brand/palmwave-icon.png"
+                src="/brand/palmwave-icon.webp"
                 alt=""
                 aria-hidden="true"
+                width={74}
+                height={160}
+                decoding="async"
                 className="h-4 w-auto"
               />
               <span className="font-display text-xs font-medium text-deep">
@@ -193,8 +204,12 @@ export function Identity() {
           <div className="inline-flex w-fit items-center rounded-2xl border border-white/10 bg-white/[0.03] px-7 py-6">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/brand/palmwave-logo-white.png"
+              src="/brand/palmwave-logo-white.webp"
               alt="Palmwave"
+              width={460}
+              height={320}
+              loading="lazy"
+              decoding="async"
               className="h-14 w-auto object-contain sm:h-16"
             />
           </div>
@@ -209,7 +224,7 @@ export function Identity() {
             {t.identity.title}
           </h2>
 
-          <div className="mt-7 space-y-5 text-base leading-relaxed text-white/75 sm:text-[17px]">
+          <div className="mt-7 space-y-5 text-base leading-relaxed text-white/80 sm:text-[17px]">
             <p>{t.identity.p1}</p>
             <p>{t.identity.p2}</p>
           </div>
@@ -244,7 +259,7 @@ export function Pillars() {
             const Icon = pillarIcons[i] ?? Code2;
             const on = active === i;
             return (
-              <div
+              <article
                 key={item.num}
                 onMouseEnter={() => setActive(i)}
                 onClick={() => setActive(i)}
@@ -257,14 +272,14 @@ export function Pillars() {
                 <div className="flex items-center justify-between">
                   <span
                     className={`font-display text-xs font-semibold tracking-widest ${
-                      on ? "text-palm" : "text-deep/40"
+                      on ? "text-palm" : "text-deep/55"
                     }`}
                   >
                     {item.num}
                   </span>
                   <span
                     className={`rounded-full px-3 py-1 font-display text-[11px] font-medium ${
-                      on ? "bg-palm/15 text-palm" : "bg-mist text-deep/75"
+                      on ? "bg-palm/15 text-palm" : "bg-mist text-deep/80"
                     }`}
                   >
                     {item.tag}
@@ -286,12 +301,12 @@ export function Pillars() {
 
                 <p
                   className={`mt-4 text-sm leading-relaxed sm:text-[15px] ${
-                    on ? "text-white/75" : "text-graphite/75"
+                    on ? "text-white/80" : "text-graphite/80"
                   }`}
                 >
                   {item.desc}
                 </p>
-              </div>
+              </article>
             );
           })}
         </div>
@@ -317,23 +332,27 @@ export function Story() {
           <h2 className="font-display text-3xl font-semibold tracking-tight text-deep sm:text-4xl">
             {t.story.title}
           </h2>
-          <p className="mt-4 text-base leading-relaxed text-graphite/75">
+          <p className="mt-4 text-base leading-relaxed text-graphite/80">
             {t.story.subtitle}
           </p>
           <div className="mt-10 hidden items-center gap-3 lg:flex">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/brand/palmwave-icon.png"
+              src="/brand/palmwave-icon.webp"
               alt=""
               aria-hidden="true"
+              width={74}
+              height={160}
+              loading="lazy"
+              decoding="async"
               className="h-12 w-auto opacity-75"
             />
             <span className="h-px w-12 bg-deep/15" />
             <a
               href={SITE.linkedin}
               target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1.5 font-display text-xs font-medium uppercase tracking-widest text-deep/65 transition hover:text-deep"
+              rel="author noreferrer"
+              className="inline-flex items-center gap-1.5 font-display text-xs font-medium uppercase tracking-widest text-deep/75 transition hover:text-deep"
             >
               <LinkedinIcon className="h-3.5 w-3.5 text-palm" />
               LinkedIn Profile
@@ -357,6 +376,7 @@ export function Story() {
                   }`}
                 >
                   <button
+                    type="button"
                     onClick={() => setOpen(on ? -1 : i)}
                     aria-expanded={on}
                     className="flex w-full items-center gap-4 p-5 text-left sm:p-6"
@@ -369,7 +389,7 @@ export function Story() {
                       <Icon className="h-4 w-4" />
                     </span>
                     <span className="flex-1">
-                      <span className="block font-display text-xs font-semibold uppercase tracking-wider text-palm">
+                      <span className="block font-display text-xs font-semibold uppercase tracking-wider text-deep/75">
                         {item.org}
                       </span>
                       <span className="mt-0.5 block font-display text-base font-semibold text-deep sm:text-lg">
@@ -377,7 +397,7 @@ export function Story() {
                       </span>
                     </span>
                     <ChevronDown
-                      className={`h-4 w-4 text-deep/45 transition-transform duration-200 ${
+                      className={`h-4 w-4 text-deep/50 transition-transform duration-200 ${
                         on ? "rotate-180 text-palm" : ""
                       }`}
                     />
@@ -389,7 +409,7 @@ export function Story() {
                     }`}
                   >
                     <div className="overflow-hidden">
-                      <p className="px-5 pb-6 text-sm leading-relaxed text-graphite/80 sm:pl-[4.5rem] sm:pr-6 sm:text-[15px]">
+                      <p className="px-5 pb-6 text-sm leading-relaxed text-graphite/85 sm:pl-[4.5rem] sm:pr-6 sm:text-[15px]">
                         {item.detail}
                       </p>
                     </div>
@@ -413,9 +433,13 @@ export function Network() {
           <div className="pointer-events-none absolute -right-8 -top-8 opacity-10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/brand/palmwave-icon-neon.png"
+              src="/brand/palmwave-icon-neon.webp"
               alt=""
               aria-hidden="true"
+              width={74}
+              height={160}
+              loading="lazy"
+              decoding="async"
               className="h-72 w-auto"
             />
           </div>
@@ -425,7 +449,7 @@ export function Network() {
             <h2 className="font-display text-3xl font-semibold leading-tight tracking-tight sm:text-4xl">
               {t.network.title}
             </h2>
-            <p className="mt-5 text-base leading-relaxed text-white/75 sm:text-[17px]">
+            <p className="mt-5 text-base leading-relaxed text-white/80 sm:text-[17px]">
               {t.network.desc}
             </p>
             <div className="mt-8 flex flex-wrap items-center gap-3.5">
@@ -453,17 +477,21 @@ export function Network() {
   );
 }
 
-export function Gallery() {
+export function Gallery({
+  mediaMap = {},
+}: {
+  mediaMap?: Record<string, boolean>;
+}) {
   const { t } = useI18n();
   const slots = [
-    { id: "MEDIA-V1-01", r: "aspect-[4/5]", l: "4:5", off: "" },
-    { id: "MEDIA-V1-02", r: "aspect-square", l: "1:1", off: "md:mt-8" },
-    { id: "MEDIA-V1-03", r: "aspect-square", l: "1:1", off: "" },
-    { id: "MEDIA-V1-04", r: "aspect-[4/5]", l: "4:5", off: "md:mt-8" },
+    { id: "MEDIA-V1-01", r: "aspect-[4/5]", l: "4:5", w: 1200, h: 1500, off: "" },
+    { id: "MEDIA-V1-02", r: "aspect-square", l: "1:1", w: 1200, h: 1200, off: "md:mt-8" },
+    { id: "MEDIA-V1-03", r: "aspect-square", l: "1:1", w: 1200, h: 1200, off: "" },
+    { id: "MEDIA-V1-04", r: "aspect-[4/5]", l: "4:5", w: 1200, h: 1500, off: "md:mt-8" },
   ];
 
   return (
-    <section className="border-t border-deep/[0.06] bg-white px-6 pb-24 pt-16 lg:pb-32">
+    <section className="border-t border-deep/[0.06] bg-white px-6 pb-24 pt-16 lg:pb-28">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
@@ -503,10 +531,14 @@ export function Gallery() {
                 slot={s.id}
                 ratio={s.r}
                 label={`${s.l} · min 1600px`}
+                hasFile={Boolean(mediaMap[s.id])}
+                alt={t.ui.captions?.[i] || s.id}
+                width={s.w}
+                height={s.h}
                 className="transition duration-500 group-hover:scale-[1.015]"
               />
               {t.ui.captions?.[i] && (
-                <span className="pointer-events-none absolute bottom-3 left-3 rounded-full bg-white/90 px-3 py-1 font-display text-[11px] font-medium text-deep backdrop-blur-sm">
+                <span className="pointer-events-none absolute bottom-3 left-3 rounded-full bg-white/95 px-3 py-1 font-display text-[11px] font-medium text-deep">
                   {t.ui.captions[i]}
                 </span>
               )}
@@ -518,8 +550,60 @@ export function Gallery() {
   );
 }
 
+export function FAQ() {
+  const { t } = useI18n();
+  return (
+    <section
+      id="faq"
+      aria-labelledby="faq-heading"
+      className="border-t border-deep/[0.06] bg-mist px-6 py-24"
+    >
+      <div className="mx-auto max-w-4xl">
+        <Eyebrow>{t.faq.eyebrow}</Eyebrow>
+        <h2
+          id="faq-heading"
+          className="font-display text-3xl font-semibold tracking-tight text-deep sm:text-4xl"
+        >
+          {t.faq.title}
+        </h2>
+
+        <div className="mt-10 space-y-3">
+          {t.faq.items.map((item, idx) => (
+            <details
+              key={idx}
+              open={idx === 0}
+              className="group rounded-2xl border border-deep/10 bg-white px-6 py-5 transition open:border-palm/70 open:shadow-sm"
+            >
+              <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-display text-base font-semibold text-deep">
+                <span>{item.q}</span>
+                <ChevronDown className="h-4 w-4 shrink-0 text-deep/50 transition-transform duration-200 group-open:rotate-180 group-open:text-palm" />
+              </summary>
+              <p className="mt-3 text-sm leading-relaxed text-graphite/85 sm:text-[15px]">
+                {item.a}
+              </p>
+            </details>
+          ))}
+        </div>
+
+        <p className="mt-6 text-xs text-graphite/65">
+          <a
+            href={SITE.linkedin}
+            target="_blank"
+            rel="author noreferrer"
+            className="font-medium text-deep underline decoration-palm/60 underline-offset-4"
+          >
+            {SITE.founderName}
+          </a>{" "}
+          · {SITE.brandName} ({SITE.locationLabel}) · {t.faq.updatedLabel}{" "}
+          <time dateTime={SITE.lastUpdated}>{SITE.lastUpdated}</time>
+        </p>
+      </div>
+    </section>
+  );
+}
+
 const inputCls =
-  "w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/40 focus:border-palm focus:bg-white/[0.07]";
+  "w-full rounded-xl border border-white/15 bg-white/[0.04] px-4 py-3 text-sm text-white outline-none transition placeholder:text-white/45 focus:border-palm focus:bg-white/[0.07]";
 const selectCls =
   "w-full rounded-xl border border-white/15 bg-[#172B3F] px-4 py-3 text-sm text-white outline-none transition focus:border-palm";
 
@@ -534,7 +618,6 @@ export function ContactFooter() {
   const [contextVal, setContextVal] = useState("");
   const [notes, setNotes] = useState("");
 
-  // Reset sub-dropdown indices smoothly when switching topic tracks
   useEffect(() => {
     setSel1Idx(0);
     setSel2Idx(0);
@@ -581,11 +664,10 @@ export function ContactFooter() {
           <h2 className="font-display text-3xl font-semibold tracking-tight sm:text-4xl lg:text-[2.65rem]">
             {t.contact.title}
           </h2>
-          <p className="mt-3 text-base text-white/70">{t.contact.subtitle}</p>
+          <p className="mt-3 text-base text-white/75">{t.contact.subtitle}</p>
         </div>
 
         <div className="mt-12 grid items-start gap-10 lg:grid-cols-12">
-          {/* Dynamic Smart Briefing Form (8 cols) */}
           <form
             onSubmit={handleWhatsAppSubmit}
             className="rounded-3xl border border-white/10 bg-white/[0.03] p-6 sm:p-8 lg:col-span-8"
@@ -610,7 +692,7 @@ export function ContactFooter() {
                     className={`rounded-full border px-4 py-2.5 text-left font-display text-xs font-medium transition ${
                       on
                         ? "border-palm bg-palm text-deep shadow-sm"
-                        : "border-white/15 bg-white/[0.03] text-white/85 hover:border-palm/50"
+                        : "border-white/15 bg-white/[0.03] text-white/90 hover:border-palm/50"
                     }`}
                   >
                     {label}
@@ -625,22 +707,24 @@ export function ContactFooter() {
               {t.form.step2Label}
             </p>
 
-            {/* Common visitor info */}
             <div className="mt-4 grid gap-3.5 sm:grid-cols-3">
               <input
                 required
+                aria-label={t.form.namePlaceholder}
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder={t.form.namePlaceholder}
                 className={inputCls}
               />
               <input
+                aria-label={t.form.originPlaceholder}
                 value={origin}
                 onChange={(e) => setOrigin(e.target.value)}
                 placeholder={t.form.originPlaceholder}
                 className={inputCls}
               />
               <input
+                aria-label={t.form.contactPlaceholder}
                 value={replyContact}
                 onChange={(e) => setReplyContact(e.target.value)}
                 placeholder={t.form.contactPlaceholder}
@@ -648,13 +732,16 @@ export function ContactFooter() {
               />
             </div>
 
-            {/* Dynamic track fields */}
             <div className="mt-4 grid gap-3.5 sm:grid-cols-2">
               <div>
-                <label className="mb-1.5 block text-xs font-medium text-white/65">
+                <label
+                  htmlFor="brief-sel-1"
+                  className="mb-1.5 block text-xs font-medium text-white/70"
+                >
                   {track.select1Label}
                 </label>
                 <select
+                  id="brief-sel-1"
                   value={sel1Idx}
                   onChange={(e) => setSel1Idx(Number(e.target.value))}
                   className={selectCls}
@@ -668,10 +755,14 @@ export function ContactFooter() {
               </div>
 
               <div>
-                <label className="mb-1.5 block text-xs font-medium text-white/65">
+                <label
+                  htmlFor="brief-sel-2"
+                  className="mb-1.5 block text-xs font-medium text-white/70"
+                >
                   {track.select2Label}
                 </label>
                 <select
+                  id="brief-sel-2"
                   value={sel2Idx}
                   onChange={(e) => setSel2Idx(Number(e.target.value))}
                   className={selectCls}
@@ -687,6 +778,7 @@ export function ContactFooter() {
 
             <div className="mt-3.5">
               <input
+                aria-label={track.inputPlaceholder}
                 value={contextVal}
                 onChange={(e) => setContextVal(e.target.value)}
                 placeholder={track.inputPlaceholder}
@@ -697,6 +789,7 @@ export function ContactFooter() {
             <div className="mt-3.5">
               <textarea
                 rows={3}
+                aria-label={track.notesPlaceholder}
                 value={notes}
                 onChange={(e) => setNotes(e.target.value)}
                 placeholder={track.notesPlaceholder}
@@ -715,7 +808,7 @@ export function ContactFooter() {
 
               <a
                 href={mailHref}
-                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3.5 font-display text-xs font-medium text-white/80 transition hover:border-palm hover:text-palm"
+                className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3.5 font-display text-xs font-medium text-white/85 transition hover:border-palm hover:text-palm"
               >
                 <Mail className="h-4 w-4 text-palm" />
                 {t.form.emailCta}
@@ -723,7 +816,6 @@ export function ContactFooter() {
             </div>
           </form>
 
-          {/* Direct Channels Card (4 cols) */}
           <div className="rounded-3xl border border-white/10 bg-white/[0.02] p-6 sm:p-8 lg:col-span-4">
             <p className="font-display text-xs font-semibold uppercase tracking-wider text-palm">
               {t.form.channelsTitle}
@@ -743,12 +835,12 @@ export function ContactFooter() {
                       <span className="block font-display text-xs font-medium text-white">
                         WhatsApp
                       </span>
-                      <span className="text-xs text-white/60">
+                      <span className="text-xs text-white/65">
                         {SITE.whatsappDisplay}
                       </span>
                     </span>
                   </span>
-                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                  <ArrowUpRight className="h-4 w-4 text-white/45 transition group-hover:text-palm" />
                 </a>
               </li>
 
@@ -756,7 +848,7 @@ export function ContactFooter() {
                 <a
                   href={SITE.linkedin}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="author noreferrer"
                   className="group flex items-center justify-between rounded-xl border border-white/10 bg-white/[0.02] px-4 py-3.5 transition hover:border-palm/50"
                 >
                   <span className="flex items-center gap-3">
@@ -765,12 +857,12 @@ export function ContactFooter() {
                       <span className="block font-display text-xs font-medium text-white">
                         LinkedIn
                       </span>
-                      <span className="text-xs text-white/60">
+                      <span className="text-xs text-white/65">
                         {SITE.linkedinHandle}
                       </span>
                     </span>
                   </span>
-                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                  <ArrowUpRight className="h-4 w-4 text-white/45 transition group-hover:text-palm" />
                 </a>
               </li>
 
@@ -787,12 +879,12 @@ export function ContactFooter() {
                       <span className="block font-display text-xs font-medium text-white">
                         Instagram
                       </span>
-                      <span className="text-xs text-white/60">
+                      <span className="text-xs text-white/65">
                         {t.form.personalIgLabel}
                       </span>
                     </span>
                   </span>
-                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                  <ArrowUpRight className="h-4 w-4 text-white/45 transition group-hover:text-palm" />
                 </a>
               </li>
 
@@ -809,12 +901,12 @@ export function ContactFooter() {
                       <span className="block font-display text-xs font-medium text-white">
                         Instagram
                       </span>
-                      <span className="text-xs text-white/60">
+                      <span className="text-xs text-white/65">
                         {t.form.agencyIgLabel}
                       </span>
                     </span>
                   </span>
-                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                  <ArrowUpRight className="h-4 w-4 text-white/45 transition group-hover:text-palm" />
                 </a>
               </li>
 
@@ -829,29 +921,32 @@ export function ContactFooter() {
                       <span className="block font-display text-xs font-medium text-white">
                         E-mail
                       </span>
-                      <span className="text-xs text-white/60">{SITE.email}</span>
+                      <span className="text-xs text-white/65">{SITE.email}</span>
                     </span>
                   </span>
-                  <ArrowUpRight className="h-4 w-4 text-white/40 transition group-hover:text-palm" />
+                  <ArrowUpRight className="h-4 w-4 text-white/45 transition group-hover:text-palm" />
                 </a>
               </li>
             </ul>
           </div>
         </div>
 
-        {/* Minimalist brand footer bar */}
         <div className="mt-20 flex flex-col justify-between gap-6 border-t border-white/10 pt-8 sm:flex-row sm:items-center">
           <div className="flex items-center gap-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/brand/palmwave-logo-white.png"
+              src="/brand/palmwave-logo-white.webp"
               alt="Palmwave"
+              width={460}
+              height={320}
+              loading="lazy"
+              decoding="async"
               className="h-8 w-auto object-contain opacity-90"
             />
             <span className="h-4 w-px bg-white/15" />
-            <span className="text-xs text-white/55">{t.footer.tagline}</span>
+            <span className="text-xs text-white/60">{t.footer.tagline}</span>
           </div>
-          <p className="text-xs text-white/45">{t.footer.copyright}</p>
+          <p className="text-xs text-white/55">{t.footer.copyright}</p>
         </div>
       </div>
     </footer>

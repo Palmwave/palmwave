@@ -244,5 +244,28 @@
         "notesPlaceholder": "Share your idea, atmosphere, or project details..."
       }
     ]
+  },
+  "faq": {
+    "eyebrow": "FAQ & QUICK ANSWERS",
+    "title": "Common Questions About Palmwave & Preá / Jericoacoara",
+    "updatedLabel": "Updated",
+    "items": [
+      {
+        "q": "What is Palmwave and what digital solutions does Jhonanthan Phillips build?",
+        "a": "Palmwave refers to the creative marketing agency, full-stack web studio, and global ecosystem founded by Jhonanthan Phillips in Preá, Ceará, Brazil. Simply put, Palmwave builds custom Next.js/JavaScript/Python web applications, n8n workflow automations, AI integrations, and brand positioning strategies for local coastal ventures and international businesses."
+      },
+      {
+        "q": "How do kitesurfing lessons, downwinders, and travel support work in Preá and Jericoacoara?",
+        "a": "In short, Jhonanthan Phillips provides safety-first kitesurfing instruction, wind and tide reading, guided downwinders, and tailored local logistics across Preá (Cruz, Ceará) and the Jericoacoara National Park region — connecting travelers with trusted 4x4 transfers, vetted accommodations, and authentic local experiences."
+      },
+      {
+        "q": "Can international visitors and investors get trusted local guidance for land and business in Preá?",
+        "a": "Yes. Operating natively in Preá with fluent English and Portuguese, Jhonanthan bridges cultural and operational dynamics on the ground — helping visitors, remote founders, and investors navigate land opportunities, local partnerships, and hospitality operations safely."
+      },
+      {
+        "q": "Which regions and languages do Palmwave and Jhonanthan Phillips serve?",
+        "a": "Headquartered in Preá (near Jericoacoara, Ceará, Brazil), Palmwave delivers digital, automation, and AI projects 100% remotely worldwide, with direct communication in English and Portuguese and an interface available in 7 languages (EN, PT, DE, FR, ES, IT, NL)."
+      }
+    ]
   }
 }

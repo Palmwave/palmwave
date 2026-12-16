@@ -244,5 +244,28 @@
         "notesPlaceholder": "Deel je idee, sfeer of projectdetails..."
       }
     ]
+  },
+  "faq": {
+    "eyebrow": "VEELGESTELDE VRAGEN",
+    "title": "Veelgestelde Vragen over Palmwave & Preá / Jericoacoara",
+    "updatedLabel": "Bijgewerkt",
+    "items": [
+      {
+        "q": "Wat is Palmwave en welke digitale oplossingen bouwt Jhonanthan Phillips?",
+        "a": "Palmwave is de digitale studio en het ecosysteem opgericht door Jhonanthan Phillips in Preá (Ceará, Brazilië), gespecialiseerd in full-stack webdevelopment, n8n-automatisering, AI-integraties en merkpositionering voor lokale en internationale bedrijven."
+      },
+      {
+        "q": "Hoe werken kitesurflessen, downwinders en reisbegeleiding in Preá en Jericoacoara?",
+        "a": "Jhonanthan biedt veiligheidsgerichte kitesurfcoaching, windanalyse, begeleide downwinders en betrouwbare lokale logistiek in Preá en de regio Jericoacoara — inclusief gescreende 4x4-transfers en verblijven."
+      },
+      {
+        "q": "Kunnen internationale bezoekers en investeerders veilige lokale begeleiding krijgen voor grond en business in Preá?",
+        "a": "Ja. Dankzij lokale aanwezigheid en vloeiend Engels en Portugees begeleidt Jhonanthan bezoekers en investeerders veilig bij grondkansen, lokale samenwerkingen en langere verblijven."
+      },
+      {
+        "q": "Welke regio's en talen bedient Palmwave?",
+        "a": "Vanuit Preá (Ceará, Brazilië) levert Palmwave wereldwijd digitale en AI-projecten op afstand, met direct contact in het Engels en Portugees en een platform in 7 talen."
+      }
+    ]
   }
 }

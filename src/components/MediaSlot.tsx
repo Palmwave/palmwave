@@ -1,10 +1,10 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
 
 /**
- * Drop-in media slot. Place your photo at /public/media/<slot>.jpg (e.g. MEDIA-HERO-01.jpg)
- * and it renders automatically. Until then, a minimalist Palmwave brand frame is displayed.
+ * Drop-in media slot. When `hasFile` is false (checked at build/server time),
+ * renders the minimalist Palmwave brand frame immediately with ZERO 404 network requests.
  */
 export default function MediaSlot({
   slot,
@@ -12,20 +12,24 @@ export default function MediaSlot({
   label,
   className = "",
   ext = "jpg",
+  hasFile = false,
+  priority = false,
+  alt,
+  width = 1200,
+  height = 1500,
 }: {
   slot: string;
   ratio: string;
   label: string;
   className?: string;
   ext?: string;
+  hasFile?: boolean;
+  priority?: boolean;
+  alt?: string;
+  width?: number;
+  height?: number;
 }) {
-  const [ok, setOk] = useState(true);
-  const ref = useRef<HTMLImageElement>(null);
-
-  useEffect(() => {
-    const el = ref.current;
-    if (el && el.complete && el.naturalWidth === 0) setOk(false);
-  }, []);
+  const [ok, setOk] = useState(hasFile);
 
   return (
     <div
@@ -34,9 +38,13 @@ export default function MediaSlot({
       {ok ? (
         // eslint-disable-next-line @next/next/no-img-element
         <img
-          ref={ref}
           src={`/media/${slot}.${ext}`}
-          alt={slot}
+          alt={alt || slot}
+          width={width}
+          height={height}
+          loading={priority ? "eager" : "lazy"}
+          fetchPriority={priority ? "high" : "auto"}
+          decoding={priority ? "sync" : "async"}
           onError={() => setOk(false)}
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -45,15 +53,19 @@ export default function MediaSlot({
           <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(110,193,228,0.18),transparent_60%)]" />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/brand/palmwave-icon-neon.png"
+            src="/brand/palmwave-icon-neon.webp"
             alt=""
             aria-hidden="true"
+            width={74}
+            height={160}
+            loading={priority ? "eager" : "lazy"}
+            decoding="async"
             className="mb-3 h-12 w-auto opacity-80"
           />
           <span className="font-mono text-[11px] font-medium tracking-widest text-palm">
             [{slot}]
           </span>
-          <span className="mt-1 text-[11px] text-white/55">
+          <span className="mt-1 text-[11px] text-white/60">
             {label} · /public/media/{slot}.{ext}
           </span>
         </div>

@@ -95,8 +95,15 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${poppins.variable} ${inter.variable}`}>
-      <body className="bg-white font-sans text-graphite antialiased selection:bg-palm/30 selection:text-deep">
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${poppins.variable} ${inter.variable}`}
+    >
+      <body
+        suppressHydrationWarning
+        className="bg-white font-sans text-graphite antialiased selection:bg-palm/30 selection:text-deep"
+      >
         <I18nProvider>{children}</I18nProvider>
       </body>
     </html>

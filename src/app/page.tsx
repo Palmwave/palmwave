@@ -1,9 +1,6 @@
-import fs from "node:fs";
-import path from "node:path";
 import Navbar from "@/components/Navbar";
 import MusicPlayer from "@/components/MusicPlayer";
 import WebMcpProvider from "@/components/WebMcpProvider";
-import type { MediaAsset } from "@/components/MediaSlot";
 import {
   Hero,
   WindTicker,
@@ -15,49 +12,11 @@ import {
   FAQ,
   ContactFooter,
 } from "@/components/Sections";
+import { getResolvedMediaMap } from "@/lib/mediaStore";
 import { SITE } from "@/lib/config";
 import en from "@/locales/en.json";
 
-const SLOTS = [
-  "MEDIA-HERO-01",
-  "MEDIA-V1-01",
-  "MEDIA-V1-02",
-  "MEDIA-V1-03",
-  "MEDIA-V1-04",
-] as const;
-
-const VIDEO_EXTS = ["mp4", "webm"] as const;
-const IMAGE_EXTS = ["webp", "jpg", "jpeg", "png"] as const;
-
-function getAvailableMedia(): Record<string, MediaAsset | null> {
-  const mediaDir = path.join(process.cwd(), "public", "media");
-  const out: Record<string, MediaAsset | null> = {};
-
-  for (const slot of SLOTS) {
-    const posterExt = IMAGE_EXTS.find((ext) =>
-      fs.existsSync(path.join(mediaDir, `${slot}.${ext}`))
-    );
-    const videoExt = VIDEO_EXTS.find((ext) =>
-      fs.existsSync(path.join(mediaDir, `${slot}.${ext}`))
-    );
-
-    if (videoExt) {
-      out[slot] = {
-        src: `/media/${slot}.${videoExt}`,
-        kind: "video",
-        poster: posterExt ? `/media/${slot}.${posterExt}` : undefined,
-      };
-    } else if (posterExt) {
-      out[slot] = {
-        src: `/media/${slot}.${posterExt}`,
-        kind: "image",
-      };
-    } else {
-      out[slot] = null;
-    }
-  }
-  return out;
-}
+export const dynamic = "force-dynamic";
 
 const jsonLd = {
   "@context": "https://schema.org",
@@ -170,7 +129,7 @@ const jsonLd = {
 };
 
 export default function Home() {
-  const mediaMap = getAvailableMedia();
+  const slots = getResolvedMediaMap();
 
   return (
     <main>
@@ -182,16 +141,16 @@ export default function Home() {
       />
       <WebMcpProvider />
       <Navbar />
-      <Hero mediaMap={mediaMap} />
+      <Hero slots={slots} />
       <WindTicker />
-      <Identity />
-      <Pillars />
-      <Story />
-      <Network />
-      <Gallery mediaMap={mediaMap} />
+      <Identity slots={slots} />
+      <Pillars slots={slots} />
+      <Story slots={slots} />
+      <Network slots={slots} />
+      <Gallery slots={slots} />
       <FAQ />
       <ContactFooter />
-      <MusicPlayer />
+      <MusicPlayer audioSrc={slots["ambient-audio"]?.audio} />
     </main>
   );
 }

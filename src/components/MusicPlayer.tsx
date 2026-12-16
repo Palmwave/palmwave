@@ -5,11 +5,12 @@ import { Pause, Play } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { SITE } from "@/lib/config";
 
-export default function MusicPlayer() {
+export default function MusicPlayer({ audioSrc }: { audioSrc?: string } = {}) {
   const { t } = useI18n();
   const audio = useRef<HTMLAudioElement>(null);
   const [playing, setPlaying] = useState(false);
   const [missing, setMissing] = useState(false);
+  const resolvedSrc = audioSrc || SITE.audioSrc;
 
   useEffect(() => {
     const a = audio.current;
@@ -41,7 +42,7 @@ export default function MusicPlayer() {
 
   return (
     <div className="fixed bottom-5 left-5 z-50">
-      <audio ref={audio} src={SITE.audioSrc} loop preload="none" />
+      <audio ref={audio} src={resolvedSrc} loop preload="none" />
       <button
         type="button"
         onClick={toggle}

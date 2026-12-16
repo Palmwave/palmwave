@@ -4,9 +4,11 @@ export const dynamic = "force-dynamic";
 
 export function GET() {
   const enableFuture = process.env.ENABLE_FUTURE_PAGES === "true";
+  const baseDisallows = ["Disallow: /painel", "Disallow: /api/admin"];
   const disallowLines = enableFuture
-    ? []
+    ? baseDisallows
     : [
+        ...baseDisallows,
         "Disallow: /kite-trips",
         "Disallow: /prea-hub",
         "Disallow: /digital-studio",

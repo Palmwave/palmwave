@@ -18,6 +18,10 @@ import {
 } from "lucide-react";
 import { useI18n } from "@/lib/i18n";
 import { SITE, waLink } from "@/lib/config";
+import {
+  buildDefaultMediaMap,
+  type ResolvedMediaMap,
+} from "@/lib/mediaSlots";
 import { HoverVideoMedia, HoverVideoVeil } from "./HoverVideo";
 import {
   CoastalWindLines,
@@ -79,8 +83,16 @@ const Eyebrow = ({
   </div>
 );
 
-export function Hero(_props: { mediaMap?: unknown } = {}) {
+const DEFAULT_SLOTS = buildDefaultMediaMap();
+
+export function Hero({
+  slots = DEFAULT_SLOTS,
+}: {
+  slots?: ResolvedMediaMap;
+  mediaMap?: unknown;
+} = {}) {
   const { t } = useI18n();
+  const heroSlot = slots["hero"] || DEFAULT_SLOTS["hero"];
   return (
     <section
       id="top"
@@ -172,14 +184,19 @@ export function Hero(_props: { mediaMap?: unknown } = {}) {
           <div className="relative">
             <SpotlightTiltCard className="rounded-2xl shadow-xl shadow-deep/10">
               <HoverVideoMedia
-                posterSrc="/media/posters/jhonanthan-kitesurf-carving-spray.webp"
-                videoSrc="/media/clips/prea-kite-crew-good-energy.mp4"
+                posterSrc={
+                  heroSlot.poster ||
+                  "/media/posters/jhonanthan-kitesurf-carving-spray.webp"
+                }
+                videoSrc={
+                  heroSlot.video || "/media/clips/prea-kite-crew-good-energy.mp4"
+                }
                 ratio="aspect-[4/5]"
                 priority
                 alt="Jhonanthan Phillips — Kitesurfing & Palmwave Preá"
                 width={1200}
                 height={1500}
-                badge="PREÁ • LIVE"
+                badge={heroSlot.badge || "PREÁ • LIVE"}
               />
             </SpotlightTiltCard>
             <div className="animate-float-slow pointer-events-none absolute -bottom-4 left-6 z-20 flex items-center gap-2.5 rounded-full border border-deep/10 bg-white/95 px-4 py-2 shadow-md shadow-deep/5 backdrop-blur-sm">
@@ -241,9 +258,14 @@ export function WindTicker() {
   );
 }
 
-export function Identity() {
+export function Identity({
+  slots = DEFAULT_SLOTS,
+}: {
+  slots?: ResolvedMediaMap;
+} = {}) {
   const { t } = useI18n();
   const [logoHover, setLogoHover] = useState(false);
+  const idSlot = slots["identity"] || DEFAULT_SLOTS["identity"];
 
   return (
     <section
@@ -254,7 +276,9 @@ export function Identity() {
     >
       {/* Subtle full-section hover crossfade of real Preá palm fronds swaying in the wind */}
       <HoverVideoVeil
-        videoSrc="/media/clips/palm-leaves-swaying-trade-wind.mp4"
+        videoSrc={
+          idSlot.video || "/media/clips/palm-leaves-swaying-trade-wind.mp4"
+        }
         active={logoHover}
         veilClassName="from-deep/90 via-deep/82 to-deepDark/94"
       />
@@ -320,7 +344,13 @@ const pillarVideos = [
   "/media/clips/dj-booth-electronic-vibe-under-palms.mp4",
 ];
 
-export function Pillars() {
+const pillarSlotIds = ["pillar-01", "pillar-02", "pillar-03", "pillar-04"];
+
+export function Pillars({
+  slots = DEFAULT_SLOTS,
+}: {
+  slots?: ResolvedMediaMap;
+} = {}) {
   const { t } = useI18n();
   // Null at rest so all 4 cards look ultra-clean; hovering/tapping any card fades in its themed video!
   const [hovered, setHovered] = useState<number | null>(null);
@@ -361,7 +391,11 @@ export function Pillars() {
                   >
                     {/* Curated video per pillar type with 700ms crossfade & Deep Blue veil */}
                     <HoverVideoVeil
-                      videoSrc={pillarVideos[i] ?? pillarVideos[0]}
+                      videoSrc={
+                        slots[pillarSlotIds[i]]?.video ??
+                        pillarVideos[i] ??
+                        pillarVideos[0]
+                      }
                       active={on}
                       veilClassName="from-deep/88 via-deep/70 to-deepDark/90"
                     />
@@ -468,14 +502,26 @@ const storyMedia = [
   },
 ];
 
-export function Story() {
+const storySlotIds = ["story-01", "story-02", "story-03", "story-04"];
+
+export function Story({
+  slots = DEFAULT_SLOTS,
+}: {
+  slots?: ResolvedMediaMap;
+} = {}) {
   const { t } = useI18n();
   const [open, setOpen] = useState<number>(0);
   const [hoverIdx, setHoverIdx] = useState<number | null>(null);
 
   const activeMediaIdx =
     hoverIdx !== null ? hoverIdx : open >= 0 ? open : 0;
-  const currentMedia = storyMedia[activeMediaIdx] ?? storyMedia[0];
+  const fallbackStory = storyMedia[activeMediaIdx] ?? storyMedia[0];
+  const liveStorySlot = slots[storySlotIds[activeMediaIdx]];
+  const currentMedia = {
+    video: liveStorySlot?.video || fallbackStory.video,
+    poster: liveStorySlot?.poster || fallbackStory.poster,
+    badge: liveStorySlot?.badge || fallbackStory.badge,
+  };
 
   return (
     <section
@@ -618,9 +664,14 @@ export function Story() {
   );
 }
 
-export function Network() {
+export function Network({
+  slots = DEFAULT_SLOTS,
+}: {
+  slots?: ResolvedMediaMap;
+} = {}) {
   const { t } = useI18n();
   const [hovered, setHovered] = useState(false);
+  const netSlot = slots["network"] || DEFAULT_SLOTS["network"];
 
   return (
     <section id="network" className="bg-white px-6 py-24">
@@ -633,7 +684,10 @@ export function Network() {
           >
             {/* Hover crossfade of Preá sunset kites & community */}
             <HoverVideoVeil
-              videoSrc="/media/clips/sunset-downwind-community-horizon.mp4"
+              videoSrc={
+                netSlot.video ||
+                "/media/clips/sunset-downwind-community-horizon.mp4"
+              }
               active={hovered}
               veilClassName="from-deep/88 via-deep/72 to-deepDark/90"
             />
@@ -731,7 +785,12 @@ const galleryItems = [
   },
 ];
 
-export function Gallery(_props: { mediaMap?: unknown } = {}) {
+export function Gallery({
+  slots = DEFAULT_SLOTS,
+}: {
+  slots?: ResolvedMediaMap;
+  mediaMap?: unknown;
+} = {}) {
   const { t } = useI18n();
 
   return (
@@ -769,26 +828,29 @@ export function Gallery(_props: { mediaMap?: unknown } = {}) {
         </Reveal>
 
         <div className="mt-12 grid grid-cols-2 items-start gap-4 md:grid-cols-4">
-          {galleryItems.map((s, i) => (
-            <Reveal key={s.id} delay={i * 90} className={s.off}>
-              <div className="group relative overflow-hidden rounded-2xl shadow-sm">
-                <HoverVideoMedia
-                  posterSrc={s.poster}
-                  videoSrc={s.video}
-                  ratio={s.r}
-                  alt={t.ui.captions?.[i] || s.badge}
-                  width={s.w}
-                  height={s.h}
-                  badge={s.badge}
-                />
-                {t.ui.captions?.[i] && (
-                  <span className="pointer-events-none absolute bottom-3 left-3 z-20 rounded-full bg-white/95 px-3 py-1 font-display text-[11px] font-medium text-deep shadow-sm transition-transform duration-300 group-hover:-translate-y-0.5">
-                    {t.ui.captions[i]}
-                  </span>
-                )}
-              </div>
-            </Reveal>
-          ))}
+          {galleryItems.map((s, i) => {
+            const gSlot = slots[s.id];
+            return (
+              <Reveal key={s.id} delay={i * 90} className={s.off}>
+                <div className="group relative overflow-hidden rounded-2xl shadow-sm">
+                  <HoverVideoMedia
+                    posterSrc={gSlot?.poster || s.poster}
+                    videoSrc={gSlot?.video || s.video}
+                    ratio={s.r}
+                    alt={t.ui.captions?.[i] || gSlot?.badge || s.badge}
+                    width={s.w}
+                    height={s.h}
+                    badge={gSlot?.badge || s.badge}
+                  />
+                  {t.ui.captions?.[i] && (
+                    <span className="pointer-events-none absolute bottom-3 left-3 z-20 rounded-full bg-white/95 px-3 py-1 font-display text-[11px] font-medium text-deep shadow-sm transition-transform duration-300 group-hover:-translate-y-0.5">
+                      {t.ui.captions[i]}
+                    </span>
+                  )}
+                </div>
+              </Reveal>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -118,11 +118,17 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           src="https://www.googletagmanager.com/gtm.js?id=GTM-WG23NHN7"
           strategy="afterInteractive"
         />
+        <Script
+          id="ga4-loader"
+          src="https://www.googletagmanager.com/gtag/js?id=G-CCV4RK6EXF"
+          strategy="afterInteractive"
+        />
         <Script id="gtm-datalayer" strategy="afterInteractive">
           {`window.dataLayer = window.dataLayer || [];
           window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
           function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());`}
+          gtag('js', new Date());
+          gtag('config', 'G-CCV4RK6EXF');`}
         </Script>
         <Script id="microsoft-clarity" strategy="afterInteractive">
           {`(function(c,l,a,r,i,t,y){
